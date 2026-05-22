@@ -3,21 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Playbook - Taller de Innovación S1</title>
+    <title>Playbook – Sesión de Prototipado: Desarrollo del Proyecto Final</title>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <h1><span class="book-icon">🚀</span> <strong>Playbook: Taller de Innovación – Sesión 1 de 4</strong></h1>
+        <h1><span class="book-icon">🛠️</span> <strong>Playbook: Sesión de Prototipado – Desarrollo del Proyecto Final</strong></h1>
         <div class="header-widgets">
             <div class="session-badge">
-                <span class="phase-label">Fase 1: Metodología</span>
-                <span class="session-label">El Factor Humano y la Misión Global</span>
+                <span class="phase-label">Fase 2: Construcción</span>
+                <span class="session-label">Prototipado del Proyecto Final 🛠️</span>
             </div>
             <div class="timer-container">
-                <span id="global-timer">⏱️ 44:00</span>
+                <span id="global-timer">⏱️ 40:00</span>
                 <button id="global-start-stop">Start</button>
                 <button id="global-reset">Reset</button>
             </div>
@@ -31,6 +31,7 @@
             </div>
         </div>
     </header>
+
     <div class="main-container">
         <aside class="activity-list">
             <h2>Actividades</h2>
@@ -42,32 +43,31 @@
                 <li><a href="#activity-4">4</a></li>
                 <li><a href="#activity-5">5</a></li>
                 <li><a href="#activity-6">6</a></li>
-                <li><a href="#activity-7">7</a></li>
-                <li><a href="#activity-8">8</a></li>
             </ul>
-            <!-- Receta Progress -->
+            <!-- Ciclo de Prototipado (Receta Tracker) -->
             <div class="receta-tracker">
-                <h3>📗 Receta</h3>
+                <h3>♻️ Ciclo</h3>
                 <div class="receta-steps">
+                    <div class="receta-step">
+                        <span class="receta-icon">📋</span>
+                        <span class="receta-label">Planear</span>
+                    </div>
                     <div class="receta-step active-step">
-                        <span class="receta-icon">🔺</span>
-                        <span class="receta-label">Real Needs</span>
+                        <span class="receta-icon">🛠️</span>
+                        <span class="receta-label">Construir</span>
                     </div>
                     <div class="receta-step">
-                        <span class="receta-icon">💡</span>
-                        <span class="receta-label">10-Star</span>
+                        <span class="receta-icon">🔎</span>
+                        <span class="receta-label">Validar</span>
                     </div>
                     <div class="receta-step">
-                        <span class="receta-icon">🔬</span>
-                        <span class="receta-label">'Huh?' Test</span>
-                    </div>
-                    <div class="receta-step">
-                        <span class="receta-icon">🧠</span>
-                        <span class="receta-label">Synthesis</span>
+                        <span class="receta-icon">🚀</span>
+                        <span class="receta-label">Entregar</span>
                     </div>
                 </div>
             </div>
         </aside>
+
         <main class="content">
             <div class="progress-bar">
                 <div class="progress"></div>
@@ -78,32 +78,54 @@
             <!-- ============================================ -->
             <div class="activity-card" id="activity-0">
                 <h2><span class="book-icon">📝</span> De un Vistazo: Comando Central</h2>
-                <p class="overview-subtitle">Todo lo que necesitas para preparar y ejecutar esta sesión en minutos.</p>
+                <p class="overview-subtitle">Una guía para acompañar al equipo en cada sesión de prototipado. Úsala igual cada vez que se sienten a construir su proyecto final.</p>
 
                 <div class="command-section">
-                    <h3>🎯 Objetivo de Aprendizaje</h3>
+                    <h3>♻️ Cómo usar este Playbook (Léelo una vez)</h3>
                     <div class="objective-box">
-                        <p><strong>Los estudiantes podrán:</strong> comprender los desafíos globales del planeta a través de los ODS y aplicar la táctica <strong>Real Needs</strong> mediante una mini-entrevista para encontrar un problema humano real que puedan resolver con robótica.</p>
+                        <p><strong>Esta guía sirve para cada una de las sesiones de prototipado</strong>, sin importar cuántas haga tu colegio (pueden ser 2, 3, 4 o más). El equipo trae su idea desde la Fase 1 (Taller de Innovación) y aquí la <strong>construye, prueba y mejora</strong> de la mano de XOLO.</p>
+                        <p style="margin-top: .6rem;">🔁 <strong>Regla de oro:</strong> cada sesión de prototipado recorre el mismo ciclo → <strong>Sincronizar → Construir (Brain Spark) → Validar → Compartir → Registrar</strong>. Solo la <strong>primera</strong> sesión añade la Actividad 2 (Plan del Proyecto). En las siguientes, salta directo de la Actividad 1 a la Actividad 3.</p>
+                    </div>
+                </div>
+
+                <div class="command-section">
+                    <h3>🎯 Objetivo de la Sesión</h3>
+                    <div class="objective-box">
+                        <p><strong>Los estudiantes podrán:</strong> avanzar de forma medible en la construcción de su prototipo de proyecto final, usando un tablero Kanban para gestionar el trabajo y a XOLO como copiloto para idear, construir y depurar, cerrando la sesión con un avance validado y registrado.</p>
                     </div>
                 </div>
 
                 <div class="command-section">
                     <h3>🧭 Táctica del Día</h3>
                     <div class="tactica-box">
-                        <div class="tactica-icon">🔺</div>
+                        <div class="tactica-icon">🛠️</div>
                         <div class="tactica-info">
-                            <h4>Real Needs – Entrevistar para entender</h4>
-                            <p>No le preguntamos a la gente "¿Qué quieres?". Les preguntamos: <strong>"¿Qué hiciste la última vez que tuviste este problema?"</strong>. Buscamos el <strong>Esfuerzo Desproporcionado</strong>.</p>
+                            <h4>Prototipo Rápido con Copiloto</h4>
+                            <p>Construir para <strong>aprender</strong>, no para impresionar. El equipo toma la siguiente tarea del Kanban, la desarrolla con la ayuda de XOLO en el <strong>Brain Spark</strong> y la valida antes de moverla a "¡Listo!". <strong>Falla barata, aprende rápido.</strong></p>
                         </div>
                     </div>
+                </div>
+
+                <div class="command-section xolo-prompt">
+                    <h3>🤖 Prompt de Referencia para XOLO (Solo para Maestro)</h3>
+                    <div class="prompt-box">
+                        <div class="prompt-header">
+                            <span class="prompt-label">⚠️ NOTA: En prototipado NO se hace AI Gym. XOLO ya conoce al estudiante y su proyecto. Los alumnos entran directo al Brain Spark. Este prompt es SOLO de referencia en caso de que un equipo no sepa cómo arrancar:</span>
+                            <button class="copy-btn" onclick="copyPrompt('main-prompt')">
+                                <i class="fas fa-copy"></i> Copiar
+                            </button>
+                        </div>
+                        <pre id="main-prompt">Xolo, pasemos al Brain Spark directamente. Estoy en una sesión de prototipado y quiero seguir construyendo mi proyecto final. Recuérdame en qué parte de mi proyecto me quedé, ayúdame a definir la siguiente tarea concreta y guíame paso a paso para construirla. Si me atoro, ayúdame a encontrar el error y a corregirlo.</pre>
+                    </div>
+                    <p class="care-reminder" style="margin-top: .8rem;"><strong>📌 Importante:</strong> el AI Gym (la fase de "aprender el concepto") ya quedó atrás en las misiones anteriores. En prototipado los estudiantes <strong>se saltan el AI Gym</strong> y le dicen a XOLO: <em>"Xolo, pasemos al Brain Spark directamente"</em>.</p>
                 </div>
 
                 <div class="command-section">
                     <h3>📦 Entregable de la Sesión</h3>
                     <div class="entregable-box">
-                        <p>🗺️ <strong>"El Mapa de Empatía Inicial":</strong> Quién es el usuario, qué problema tiene y qué esfuerzo está haciendo hoy.</p>
-                        <p>🌍 <strong>Misión ODS Confirmada:</strong> Número y nombre del ODS que guía al estudio de diseño.</p>
-                        <p>📋 <strong>Registro del estudio:</strong> Nombre, integrantes y roles para dar continuidad.</p>
+                        <p>🧩 <strong>Avance del prototipo:</strong> al menos una tarea del núcleo construida y probada durante la sesión.</p>
+                        <p>📊 <strong>Kanban actualizado:</strong> las tarjetas reflejan el estado real (Por Hacer / En Construcción / En Revisión / ¡Listo!).</p>
+                        <p>📸 <strong>Evidencia subida a Gnius Space:</strong> captura del avance + captura de la conversación con XOLO (GCS o ayuda recibida).</p>
                     </div>
                 </div>
 
@@ -113,22 +135,22 @@
                         <div class="essential-card">
                             <div class="essential-icon">🎓</div>
                             <h4>Concepto Clave</h4>
-                            <p><strong>Real Needs:</strong> Encontrar el esfuerzo real de la gente observando sus acciones, no sus deseos.</p>
+                            <p><strong>Núcleo (MVP):</strong> la versión más básica pero funcional del proyecto. Se construye primero lo esencial; los extras vienen después si hay tiempo.</p>
+                        </div>
+                        <div class="essential-card">
+                            <div class="essential-icon">📊</div>
+                            <h4>Herramienta de Gestión</h4>
+                            <p>El <strong>Kanban</strong> hace visible el trabajo. Cada tarea avanza por columnas hasta llegar a "¡Listo!". Nadie trabaja sin una tarjeta en "En Construcción".</p>
                         </div>
                         <div class="essential-card">
                             <div class="essential-icon">🤝</div>
                             <h4>Dinámica de Equipo</h4>
-                            <p>Formación de "Estudios de Innovación" de 3-4 personas con roles fijos para las 4 sesiones.</p>
+                            <p>Mismos equipos y roles desde la Fase 1. Cuatro roles activos: Arquitecto/a, Constructor/a, Validador/a y Coordinador/a.</p>
                         </div>
                         <div class="essential-card">
-                            <div class="essential-icon">🌍</div>
-                            <h4>Conexión Global</h4>
-                            <p>Los 17 ODS de la ONU como marco de referencia para identificar problemas reales del planeta.</p>
-                        </div>
-                        <div class="essential-card">
-                            <div class="essential-icon">👨‍🏫</div>
-                            <h4>Rol del Docente</h4>
-                            <p>El maestro guía toda la sesión con narrativa, preguntas y facilitación activa. No hay interacción con XOLO en esta fase.</p>
+                            <div class="essential-icon">🤖</div>
+                            <h4>Rol de XOLO</h4>
+                            <p>XOLO es el <strong>copiloto</strong>. Ayuda a idear, a construir y a depurar. Entran directo al Brain Spark. Las decisiones siguen siendo del equipo.</p>
                         </div>
                     </div>
                 </div>
@@ -136,94 +158,82 @@
                 <div class="command-section">
                     <h3>📦 Checklist de Materiales</h3>
                     <div class="materials-checklist">
-                        <label><input type="checkbox"> Proyector/pantalla + presentación (9 diapositivas)</label>
-                        <label><input type="checkbox"> Video <a href="https://www.youtube.com/watch?v=MCKH5xk8X-g" target="_blank">"Objetivos de Desarrollo Sostenible" – UNESCO Etxea</a></label>
-                        <label><input type="checkbox"> Hojas de "Entrevista de Innovación" (con espacio para anotar acciones, no deseos)</label>
-                        <label><input type="checkbox"> Kit de Micro:bit + Cutebot a la vista (referencia, no se usan aún)</label>
-                        <label><input type="checkbox"> Invitado o perfil de usuario: alguien de la escuela (conserje, bibliotecaria, alumno de 1º) con un problema real</label>
-                        <label><input type="checkbox"> Registro simple de equipos, integrantes y roles</label>
+                        <label><input type="checkbox"> Proyector/pantalla + presentación de apoyo</label>
+                        <label><input type="checkbox"> Internet estable + Gnius Space con XOLO activo</label>
+                        <label><input type="checkbox"> El kit o herramienta del proyecto de cada equipo (según su solución)</label>
+                        <label><input type="checkbox"> Dossier / Expediente del proyecto de la Fase 1 (Taller de Innovación) a la mano</label>
+                        <label><input type="checkbox"> Tablero Kanban por equipo (físico: post-its y cartulina; o digital)</label>
+                        <label><input type="checkbox"> Materiales de construcción según el proyecto (reciclables, componentes, archivos, etc.)</label>
+                        <label><input type="checkbox"> Hoja de registro de avance / bitácora del equipo</label>
                     </div>
-                    <p class="care-reminder"><strong>📌 Nota importante:</strong> En esta fase NO se programa ni se usa hardware directamente. El kit está a la vista como referencia de los "superpoderes" técnicos disponibles (sensores de distancia, seguimiento de líneas, radio).</p>
+                    <p class="care-reminder"><strong>🛡️ Cuidado del equipo:</strong> cada equipo es responsable de sus materiales y herramientas. Guardar y etiquetar el trabajo al final de cada sesión es parte del entregable: el prototipo debe poder retomarse igual la próxima vez.</p>
                 </div>
 
                 <div class="command-section">
-                    <h3>🗓️ Secuencia de la Sesión (~44 min)</h3>
+                    <h3>🗓️ Secuencia de una Sesión Típica (~40 min)</h3>
                     <div class="timeline">
                         <div class="timeline-item">
                             <div class="timeline-dot">1</div>
                             <div class="timeline-content">
-                                <strong>El Compromiso de los Diseñadores</strong>
-                                <span class="time-badge">4 min</span>
-                                <p>Bienvenida, transformación en "Diseñadores de Innovación" y contexto.</p>
+                                <strong>Sincronización del Equipo (Stand-up)</strong>
+                                <span class="time-badge">5 min</span>
+                                <p>Revisar el Kanban y fijar la meta concreta del día.</p>
                             </div>
                         </div>
                         <div class="timeline-item">
                             <div class="timeline-dot">2</div>
                             <div class="timeline-content">
-                                <strong>La Receta: Nuestros Pasos Maestros</strong>
-                                <span class="time-badge">4 min</span>
-                                <p>Presentación de la metodología de 4 pasos.</p>
+                                <strong>Plan del Proyecto (SOLO 1ª sesión)</strong>
+                                <span class="time-badge">+10 min</span>
+                                <p>Definir el Núcleo (MVP), crear el Backlog, asignar roles y montar el Kanban. En sesiones posteriores se OMITE.</p>
                             </div>
                         </div>
                         <div class="timeline-item">
                             <div class="timeline-dot">3</div>
                             <div class="timeline-content">
-                                <strong>Formación de Estudios y Código de Honor</strong>
-                                <span class="time-badge">6 min</span>
-                                <p>Crear equipos, asignar roles y aceptar el código.</p>
+                                <strong>Brain Spark con XOLO</strong>
+                                <span class="time-badge">20 min</span>
+                                <p>"Xolo, pasemos al Brain Spark directamente." Idear, obtener el GCS y construir la tarea del día.</p>
                             </div>
                         </div>
                         <div class="timeline-item">
                             <div class="timeline-dot">4</div>
                             <div class="timeline-content">
-                                <strong>El Briefing Global: UNESCO y los ODS</strong>
+                                <strong>Ciclo de Construcción y Validación</strong>
                                 <span class="time-badge">10 min</span>
-                                <p>Video UNESCO, exploración de los ODS, selección de un ODS por equipo.</p>
+                                <p>El Validador/a revisa, da feedback claro y la tarea avanza a "¡Listo!" o vuelve a corregirse.</p>
                             </div>
                         </div>
                         <div class="timeline-item">
                             <div class="timeline-dot">5</div>
                             <div class="timeline-content">
-                                <strong>Táctica 1: Real Needs</strong>
-                                <span class="time-badge">7 min</span>
-                                <p>Introducción al concepto de "Esfuerzo Desproporcionado" y cómo entrevistar.</p>
+                                <strong>Gnius STORM – Compartir el Avance</strong>
+                                <span class="time-badge">4 min</span>
+                                <p>Demo rápida entre equipos y subida de evidencias a Gnius Space.</p>
                             </div>
                         </div>
                         <div class="timeline-item">
                             <div class="timeline-dot">6</div>
                             <div class="timeline-content">
-                                <strong>Caso: Santi y las Tortugas Perdidas</strong>
-                                <span class="time-badge">7 min</span>
-                                <p>Ejemplo vívido que modela la táctica Real Needs con un caso real.</p>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-dot">7</div>
-                            <div class="timeline-content">
-                                <strong>Entrevista de Campo / Perfil de Usuario</strong>
-                                <span class="time-badge">5 min</span>
-                                <p>Los equipos eligen un usuario real y llenan el Expediente.</p>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-dot">8</div>
-                            <div class="timeline-content">
-                                <strong>Cierre: El Compromiso de Diseño</strong>
+                                <strong>Cierre y Bitácora</strong>
                                 <span class="time-badge">1 min</span>
-                                <p>Resumen del Paso 1 completado y anticipación de la Sesión 2.</p>
+                                <p>Actualizar Kanban, guardar el trabajo y dejar lista la próxima tarea.</p>
                             </div>
                         </div>
                     </div>
+                    <p class="care-reminder"><strong>⏱️ Nota de tiempos:</strong> los 40 min son una sesión típica (sin Actividad 2). En la <strong>primera</strong> sesión de prototipado, suma ~10 min para el Plan del Proyecto o recorta el Brain Spark a ~12 min. Ajusta libremente según la duración real de tu clase.</p>
                 </div>
 
                 <div class="command-section">
                     <h3>🚨 Resolución Rápida de Problemas</h3>
                     <div class="troubleshooting-list">
                         <ul>
-                            <li><strong>Si el video de UNESCO no carga:</strong> Tener descargado el video o preparar una explicación verbal con las imágenes de los ODS en la diapositiva 5.</li>
-                            <li><strong>Si un equipo no encuentra un "usuario real":</strong> Sugerir perfiles dentro de la escuela: el conserje que barre el patio en el calor, la maestra que organiza materiales a mano, un alumno pequeño que se pierde en los pasillos.</li>
-                            <li><strong>Si los equipos inventan necesidades en vez de observarlas:</strong> Recordarles la pregunta mágica: "¿Qué hiciste la ÚLTIMA VEZ que tuviste este problema?".</li>
-                            <li><strong>Si un equipo tiene 3 integrantes:</strong> Una persona puede asumir dos roles. Lo ideal es combinar Curador + otro rol.</li>
+                            <li><strong>Si los alumnos no pueden ingresar a Gnius Space:</strong> activa XOLO SOS en <a href="https://xolo.gnius.club" target="_blank">xolo.gnius.club</a> para continuar la sesión sin interrumpir la clase.</li>
+                            <li><strong>Si un equipo no sabe por dónde seguir:</strong> que abran su Dossier de la Fase 1 y le digan a XOLO <em>"Xolo, pasemos al Brain Spark directamente"</em> pidiéndole recordar dónde se quedaron y cuál es la siguiente tarea concreta.</li>
+                            <li><strong>Si un equipo quiere construirlo TODO de golpe:</strong> recuérdales el Núcleo (MVP). Pregunta: "¿Qué es lo MÍNIMO que necesitan para mostrar que su idea funciona?". Eso se construye primero.</li>
+                            <li><strong>Si una tarea se atora o falla:</strong> ¡es una pista, no un fracaso! Que copien el error o describan el problema a XOLO y pidan ayuda para depurarlo paso a paso.</li>
+                            <li><strong>Si un equipo termina su tarea antes de tiempo:</strong> el Coordinador/a mueve una nueva tarjeta de "Por Hacer" a "En Construcción". Siempre hay siguiente paso.</li>
+                            <li><strong>Si falta material o tecnología específica:</strong> el equipo puede prototipar en papel, maqueta o boceto la parte que no pueda construir hoy, y dejarla anotada en el Kanban para la próxima sesión.</li>
                         </ul>
                     </div>
                 </div>
@@ -231,342 +241,22 @@
                 <div class="command-section registro-docente">
                     <h3>📊 Registro Docente (Seguimiento)</h3>
                     <div class="registro-checklist">
-                        <label><input type="checkbox"> ¿Los equipos identificaron una persona real con un problema real?</label>
-                        <label><input type="checkbox"> ¿Registraron el esfuerzo actual del usuario (acciones, no deseos)?</label>
-                        <label><input type="checkbox"> ¿Cada equipo tiene un ODS vinculado a su caso?</label>
-                        <label><input type="checkbox"> ¿Se asignaron roles y nombre al estudio?</label>
-                        <label><input type="checkbox"> ¿Se mantuvo la continuidad del estudio para las siguientes sesiones?</label>
+                        <label><input type="checkbox"> ¿Cada equipo tiene su Núcleo (MVP) definido y a la vista?</label>
+                        <label><input type="checkbox"> ¿El Kanban refleja el estado real del trabajo al cerrar la sesión?</label>
+                        <label><input type="checkbox"> ¿Los equipos usaron a XOLO como copiloto (no como respuesta automática)?</label>
+                        <label><input type="checkbox"> ¿Hubo al menos un ciclo de validación (revisar → feedback → corregir)?</label>
+                        <label><input type="checkbox"> ¿Se subió evidencia a Gnius Space y se guardó el trabajo para continuar?</label>
+                        <label><input type="checkbox"> ¿Los roles del equipo se mantuvieron activos durante la sesión?</label>
                     </div>
                 </div>
             </div>
 
             <!-- ============================================ -->
-            <!-- ACTIVIDAD 1: EL COMPROMISO DE LOS DISEÑADORES -->
+            <!-- ACTIVIDAD 1: SINCRONIZACIÓN DEL EQUIPO -->
             <!-- ============================================ -->
             <div class="activity-card" id="activity-1">
                 <div class="activity-header">
-                    <h2>🚀 Act. 1: El Compromiso de los Diseñadores</h2>
-                    <div class="activity-timer">
-                        <span class="activity-duration">⏱️ 04:00</span>
-                        <button class="timer-start-btn" data-duration="240">Iniciar</button>
-                    </div>
-                </div>
-                <div class="roles-section">
-                    <div class="role-card role-teacher">
-                        <h4>👨‍🏫 Rol del Maestro</h4>
-                        <ul>
-                            <li>Dar la bienvenida con energía e intriga.</li>
-                            <li>Proyectar diapositiva 1.</li>
-                            <li>Presentar la transformación: de "estudiantes de robótica" a "Diseñadores de Innovación".</li>
-                            <li>Explicar que las 4 sesiones son un arco continuo con el mismo equipo y usuario.</li>
-                        </ul>
-                    </div>
-                    <div class="role-card role-student">
-                        <h4>👦 Rol del Alumno</h4>
-                        <ul>
-                            <li>Escucha con atención la nueva misión.</li>
-                            <li>Entiende la diferencia entre "programar" y "diseñar para alguien".</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="slide-reference">
-                    <h4>📊 Diapositiva 1: Agencia de Diseñadores de Innovación Gnius 🚀</h4>
-                    <div class="slide-content">
-                        <p><strong>Imagen:</strong> Ingenieros y diseñadores trabajando en equipo con tecnología y bocetos.</p>
-                        <p class="highlight-text">🎯 Hoy dejamos de ser estudiantes de robótica para convertirnos en <strong>Diseñadores de Innovación</strong>.</p>
-                    </div>
-                </div>
-                <div class="optional-script">
-                    <button class="collapsible-button">📖 Ver guion detallado del docente</button>
-                    <div class="collapsible-content">
-                        <p class="dialogue assistant">"¡Bienvenidos, Agencia de 4º grado! 👋✨ Hoy dejamos de ser estudiantes de robótica para convertirnos en <strong>Diseñadores de Innovación</strong>. ¿Saben cuál es la diferencia? Un programador escribe código, pero un Diseñador de Innovación usa ese código para cambiar la vida de una persona real.<br><br>Robert Fabricant, un gran innovador, dijo: <em>'El medio de la innovación es el comportamiento humano en el mundo real'</em>. Eso significa que hoy no buscaremos ideas en Google, las buscaremos hablando con la gente. ¡Nuestros Cutebots y Micro:bits están esperando una misión real!<br><br>Además, durante estas 4 sesiones trabajaremos con el mismo equipo y sobre el mismo caso de usuario, para que su proyecto avance con continuidad y no como actividades separadas."</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ============================================ -->
-            <!-- ACTIVIDAD 2: LA RECETA -->
-            <!-- ============================================ -->
-            <div class="activity-card" id="activity-2">
-                <div class="activity-header">
-                    <h2>📘 Act. 2: La Receta – Nuestros Pasos Maestros</h2>
-                    <div class="activity-timer">
-                        <span class="activity-duration">⏱️ 04:00</span>
-                        <button class="timer-start-btn" data-duration="240">Iniciar</button>
-                    </div>
-                </div>
-                <div class="roles-section">
-                    <div class="role-card role-teacher">
-                        <h4>👨‍🏫 Rol del Maestro</h4>
-                        <ul>
-                            <li>Proyectar diapositiva 2.</li>
-                            <li>Presentar los 4 pasos de la metodología "Diseñador de Innovaciones".</li>
-                            <li>Dejar claro que hoy se activa solo el Paso 1: Real Needs.</li>
-                        </ul>
-                    </div>
-                    <div class="role-card role-student">
-                        <h4>👦 Rol del Alumno</h4>
-                        <ul>
-                            <li>Conocer la receta completa de 4 pasos.</li>
-                            <li>Entender que cada sesión avanza un paso.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="slide-reference">
-                    <h4>📊 Diapositiva 2: La Receta del Diseñador 📘🎨</h4>
-                    <div class="slide-content">
-                        <p><strong>Imagen:</strong> Libreta de bocetos con 4 iconos de colores.</p>
-                        <div class="receta-visual">
-                            <div class="receta-paso receta-activo"><span>🔺</span> <strong>1. Real Needs</strong><br>Entrevistar para encontrar el esfuerzo real.</div>
-                            <div class="receta-paso"><span>💡</span> <strong>2. 10-Star Experience</strong><br>Imaginar la solución perfecta sin límites.</div>
-                            <div class="receta-paso"><span>🔬</span> <strong>3. 'Huh?' Test</strong><br>Validar si nuestro mensaje se entiende.</div>
-                            <div class="receta-paso"><span>🧠</span> <strong>4. Speedy Synthesis</strong><br>Aprender rápido de lo que salió mal.</div>
-                        </div>
-                        <p class="highlight-text" style="margin-top: 1rem;">🎯 Hoy activamos el primer ingrediente: <strong>Real Needs</strong></p>
-                    </div>
-                </div>
-                <div class="optional-script">
-                    <button class="collapsible-button">📖 Ver guion detallado del docente</button>
-                    <div class="collapsible-content">
-                        <p class="dialogue assistant">"Para que nuestras ideas no se queden solo en dibujos, seguiremos una receta especial de 4 pasos llamada <strong>Diseñador de Innovaciones</strong>. Estos son nuestros ingredientes:<br><br>1. <strong>Real Needs (🔺):</strong> Entrevistar para encontrar el esfuerzo real de la gente.<br>2. <strong>10-Star Experience (💡):</strong> Imaginar la solución perfecta sin límites.<br>3. <strong>'Huh?' Test (🔬):</strong> Validar si nuestro mensaje se entiende.<br>4. <strong>Speedy Synthesis (🧠):</strong> Aprender rápido de lo que salió mal.<br><br>¡Hoy activamos el primer ingrediente: Real Needs! Primero comprenderemos a una persona, su problema y el esfuerzo que hace hoy. Ese hallazgo será la base de la sesión 2, cuando imaginemos una solución ideal para ese mismo usuario."</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ============================================ -->
-            <!-- ACTIVIDAD 3: FORMACIÓN DE ESTUDIOS -->
-            <!-- ============================================ -->
-            <div class="activity-card" id="activity-3">
-                <div class="activity-header">
-                    <h2>🤝 Act. 3: Estudios de Innovación y Código de Honor</h2>
-                    <div class="activity-timer">
-                        <span class="activity-duration">⏱️ 06:00</span>
-                        <button class="timer-start-btn" data-duration="360">Iniciar</button>
-                    </div>
-                </div>
-                <div class="roles-section">
-                    <div class="role-card role-teacher">
-                        <h4>👨‍🏫 Rol del Maestro</h4>
-                        <ul>
-                            <li>Proyectar diapositiva 3.</li>
-                            <li>Organizar equipos de 3-4 personas.</li>
-                            <li>Presentar el Código de Honor.</li>
-                            <li>Asignar o dejar que elijan roles colaborativos.</li>
-                            <li>Registrar nombre de estudio, integrantes y roles.</li>
-                        </ul>
-                    </div>
-                    <div class="role-card role-student">
-                        <h4>👦 Rol del Alumno</h4>
-                        <ul>
-                            <li>Formar equipos y poner nombre al estudio.</li>
-                            <li>Aceptar el Código de Honor.</li>
-                            <li>Elegir un rol dentro del estudio.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="slide-reference">
-                    <h4>📊 Diapositiva 3: Nuestros Estudios de Innovación 🧑‍🔬🤝</h4>
-                    <div class="slide-content">
-                        <p><strong>Imagen:</strong> Equipo unido y un sello de garantía.</p>
-                        <div class="team-roles-grid">
-                            <div class="team-role-card">
-                                <span class="team-role-icon">🎤</span>
-                                <h5>Entrevistador/a de campo</h5>
-                                <p>Guía preguntas y ayuda a recuperar la voz del usuario.</p>
-                            </div>
-                            <div class="team-role-card">
-                                <span class="team-role-icon">🔎</span>
-                                <h5>Traductor/a de hallazgos</h5>
-                                <p>Convierte lo observado en ideas claras para el equipo.</p>
-                            </div>
-                            <div class="team-role-card">
-                                <span class="team-role-icon">🏗️</span>
-                                <h5>Arquitecto/a de solución</h5>
-                                <p>Visualiza cómo resolver el problema con robótica.</p>
-                            </div>
-                            <div class="team-role-card">
-                                <span class="team-role-icon">📋</span>
-                                <h5>Curador/a del proceso</h5>
-                                <p>Da seguimiento al caso, receta y acuerdos del equipo.</p>
-                            </div>
-                        </div>
-                        <p class="highlight-text" style="margin-top: 1rem;">⚠️ Si un equipo tiene 3 integrantes, una persona asume dos funciones.</p>
-                    </div>
-                </div>
-                <div class="codigo-honor">
-                    <h4>🏅 Código de Honor</h4>
-                    <div class="honor-items">
-                        <div class="honor-item"><strong>1. Empatía Total:</strong> Nos ponemos en los zapatos del otro.</div>
-                        <div class="honor-item"><strong>2. Curiosidad Extrema:</strong> Preguntamos "¿Cómo lo hiciste?" en lugar de suponer.</div>
-                        <div class="honor-item"><strong>3. Respeto al Material:</strong> El Cutebot es nuestra herramienta para ayudar.</div>
-                        <div class="honor-item"><strong>4. Falla rápido, aprende más rápido:</strong> Si algo no funciona, ¡es una pista para mejorar!</div>
-                    </div>
-                </div>
-                <div class="optional-script">
-                    <button class="collapsible-button">📖 Ver guion detallado del docente</button>
-                    <div class="collapsible-content">
-                        <p class="dialogue assistant">"Para trabajar, nos dividiremos en <strong>Estudios de Innovación</strong> de 3 o 4 personas. Pónganle un nombre a su estudio que inspire confianza. Pero antes, acepten nuestro <strong>Código de Honor</strong>:<br><br>1. Empatía Total: Nos ponemos en los zapatos del otro.<br>2. Curiosidad Extrema: Preguntamos '¿Cómo lo hiciste?' en lugar de suponer.<br>3. Respeto al Material: El Cutebot es nuestra herramienta para ayudar.<br>4. Falla rápido, aprende más rápido: Si algo no funciona, ¡es una pista para mejorar!<br><br>¿Aceptan el reto?<br><br>Además, cada estudio tendrá roles colaborativos propios de esta receta y se mantendrán durante las 4 sesiones."</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ============================================ -->
-            <!-- ACTIVIDAD 4: EL BRIEFING GLOBAL -->
-            <!-- ============================================ -->
-            <div class="activity-card" id="activity-4">
-                <div class="activity-header">
-                    <h2>🌍 Act. 4: El Briefing Global – UNESCO y los ODS</h2>
-                    <div class="activity-timer">
-                        <span class="activity-duration">⏱️ 10:00</span>
-                        <button class="timer-start-btn" data-duration="600">Iniciar</button>
-                    </div>
-                </div>
-                <div class="roles-section">
-                    <div class="role-card role-teacher">
-                        <h4>👨‍🏫 Rol del Maestro</h4>
-                        <ul>
-                            <li>Proyectar diapositivas 4 y 5.</li>
-                            <li>Reproducir el video de UNESCO Etxea.</li>
-                            <li>Facilitar la reflexión después del video.</li>
-                            <li>Guiar a cada equipo para elegir un ODS.</li>
-                        </ul>
-                    </div>
-                    <div class="role-card role-student">
-                        <h4>👦 Rol del Alumno</h4>
-                        <ul>
-                            <li>Ver el video con atención.</li>
-                            <li>Cada integrante propone un ODS que considere importante.</li>
-                            <li>El estudio acuerda cuál ODS se relaciona mejor con el problema que quieren investigar.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="slide-reference">
-                    <h4>📊 Diapositiva 4: Misión 2030 🌍</h4>
-                    <div class="slide-content">
-                        <p><strong>Video:</strong> <a href="https://www.youtube.com/watch?v=MCKH5xk8X-g" target="_blank">"Objetivos de Desarrollo Sostenible" – UNESCO Etxea</a></p>
-                    </div>
-                </div>
-                <div class="slide-reference" style="margin-top: 1rem;">
-                    <h4>📊 Diapositiva 5: Nuestros Desafíos Mundiales</h4>
-                    <div class="slide-content">
-                        <p><strong>Imagen:</strong> Mapa de los 17 ODS con imágenes de problemas reales (sequía, tráfico, desigualdad).</p>
-                        <p class="highlight-text">🤔 Pregunta guía: ¿Qué ODS les gustaría atacar? Tal vez un Cutebot que ayude a recolectar agua (ODS 6) o un Micro:bit que detecte el desperdicio de energía (ODS 7).</p>
-                    </div>
-                </div>
-                <div class="optional-script">
-                    <button class="collapsible-button">📖 Ver guion detallado del docente</button>
-                    <div class="collapsible-content">
-                        <p class="dialogue assistant">"El mundo no está en silencio; nos está pidiendo ayuda. Vamos a ver este video de la UNESCO. Es un mensaje serio sobre lo que le está pasando a nuestro hogar común. 🎥<br><br><em>(Después del video)</em>: Diseñadores, ¿vieron los retos? Pobreza, cambio climático, falta de agua... Sus proyectos de robótica pueden ser la respuesta. Tal vez un Cutebot que ayude a recolectar agua (ODS 6) o un Micro:bit que detecte el desperdicio de energía (ODS 7).<br><br>Elijan ahora un ODS que les gustaría atacar. <strong>Primero, cada integrante propone un ODS que considere importante. Después, el estudio acuerda cuál se relaciona mejor con el usuario o problema que quieren investigar.</strong>"</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ============================================ -->
-            <!-- ACTIVIDAD 5: TÁCTICA REAL NEEDS -->
-            <!-- ============================================ -->
-            <div class="activity-card" id="activity-5">
-                <div class="activity-header">
-                    <h2>🔺 Act. 5: Táctica 1 – Real Needs</h2>
-                    <div class="activity-timer">
-                        <span class="activity-duration">⏱️ 07:00</span>
-                        <button class="timer-start-btn" data-duration="420">Iniciar</button>
-                    </div>
-                </div>
-                <div class="roles-section">
-                    <div class="role-card role-teacher">
-                        <h4>👨‍🏫 Rol del Maestro</h4>
-                        <ul>
-                            <li>Proyectar diapositiva 6.</li>
-                            <li>Explicar la diferencia entre preguntar "¿Qué quieres?" vs "¿Qué hiciste?".</li>
-                            <li>Introducir el concepto de "Esfuerzo Desproporcionado".</li>
-                            <li>Dejar claro: en este paso NO se diseña la solución, solo se entiende al usuario.</li>
-                        </ul>
-                    </div>
-                    <div class="role-card role-student">
-                        <h4>👦 Rol del Alumno</h4>
-                        <ul>
-                            <li>Comprender qué es un "esfuerzo desproporcionado".</li>
-                            <li>Aprender la pregunta mágica para entrevistar.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="slide-reference">
-                    <h4>📊 Diapositiva 6: Real Needs – No preguntes qué quieren 🔺</h4>
-                    <div class="slide-content">
-                        <p><strong>Imagen:</strong> Un periodista entrevistando a alguien vs. un inventor observando.</p>
-                        <div class="pregunta-magica">
-                            <p class="pregunta-label">🔑 La Pregunta Mágica:</p>
-                            <p class="pregunta-texto">"¿Qué hiciste la última vez que tuviste este problema?"</p>
-                        </div>
-                        <p class="highlight-text" style="margin-top: 1rem;">💛 Si alguien pierde 2 horas haciendo algo aburrido, usa mucha fuerza, o se confunde siempre... ¡Ahí hay una <strong>necesidad real</strong>!</p>
-                    </div>
-                </div>
-                <div class="optional-script">
-                    <button class="collapsible-button">📖 Ver guion detallado del docente</button>
-                    <div class="collapsible-content">
-                        <p class="dialogue assistant">"Para innovar, no le preguntamos a la gente: '¿Qué quieres?', porque a veces no lo saben. Les preguntamos: <strong>'¿Qué hiciste la última vez que tuviste este problema?'</strong>.<br><br>Buscamos el <strong>Esfuerzo Desproporcionado</strong>. Si alguien pierde 2 horas haciendo algo aburrido, o usa mucha fuerza, o se confunde siempre... ¡Ahí hay una necesidad real! 💛 El Cutebot y el Micro:bit sirven para eliminar ese esfuerzo pesado y convertirlo en algo automático y fácil.<br><br><strong>En este paso no vamos a diseñar todavía la solución; vamos a entender con precisión qué hace la persona, qué le cuesta trabajo y por qué ese problema sí importa.</strong>"</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ============================================ -->
-            <!-- ACTIVIDAD 6: CASO SANTI -->
-            <!-- ============================================ -->
-            <div class="activity-card" id="activity-6">
-                <div class="activity-header">
-                    <h2>🐢 Act. 6: Santi y el Misterio de las Tortugas Perdidas</h2>
-                    <div class="activity-timer">
-                        <span class="activity-duration">⏱️ 07:00</span>
-                        <button class="timer-start-btn" data-duration="420">Iniciar</button>
-                    </div>
-                </div>
-                <div class="roles-section">
-                    <div class="role-card role-teacher">
-                        <h4>👨‍🏫 Rol del Maestro</h4>
-                        <ul>
-                            <li>Proyectar diapositiva 7.</li>
-                            <li>Narrar el caso de Santi con emoción y dramatismo.</li>
-                            <li>Modelar cómo se identifica el "Esfuerzo Desproporcionado".</li>
-                            <li>Guiar la reflexión: buscar a su propio "Santiago".</li>
-                        </ul>
-                    </div>
-                    <div class="role-card role-student">
-                        <h4>👦 Rol del Alumno</h4>
-                        <ul>
-                            <li>Escuchar el caso con atención e identificar los elementos clave.</li>
-                            <li>Reflexionar: ¿Quién en su comunidad hace un esfuerzo similar?</li>
-                            <li>Dibujar a esa persona "en plena acción" y pensar qué superpoder del Cutebot la salvaría.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="slide-reference">
-                    <h4>📊 Diapositiva 7: ¡Misión de Rescate en la Costa! 🐢🔦</h4>
-                    <div class="slide-content">
-                        <p><strong>Imagen:</strong> Playa de noche con hoteles brillantes. Un guardabosques (Santi) corriendo con cubeta y linterna, atrapando tortuguitas que caminan hacia la ciudad.</p>
-                        <div class="caso-analisis">
-                            <h5>💛 Análisis de la Necesidad Real:</h5>
-                            <div class="caso-item"><strong>Afectados:</strong> Santi y las tortuguitas.</div>
-                            <div class="caso-item"><strong>Esfuerzo Torpe:</strong> Correr por la arena cargando una cubeta manual.</div>
-                            <div class="caso-item"><strong>Poder del Micro:bit:</strong> ¿Y si usamos el Sensor de Luz para crear Cutebots 'Guía' que detecten luz peligrosa y guíen a las tortugas al mar?</div>
-                        </div>
-                    </div>
-                </div>
-                <div class="optional-script">
-                    <button class="collapsible-button">📖 Ver guion detallado del docente</button>
-                    <div class="collapsible-content">
-                        <p class="dialogue assistant">"¡Diseñadores, miren esta emergencia! 🚨 Santiago es un guardián de la naturaleza en las costas de México (ODS 14: Vida Submarina). Su trabajo es proteger a las tortugas bebé cuando nacen.<br><br>Por naturaleza, las tortuguitas siguen la luz de la luna para llegar al mar, pero ahora hay un problema real: ¡La Ciudad! 🏙️ Los hoteles tienen luces tan potentes que las tortugas se confunden, caminan hacia la calle y mueren por el calor o los autos.<br><br><strong>Miren el Esfuerzo de Santi:</strong> Él tiene que pasar toda la noche corriendo por kilómetros de playa, sudando bajo el calor, cargando tortuguitas una por una en una cubeta para regresarlas al agua. Santi no duerme, se cansa muchísimo y, aun así, ¡no puede salvarlas a todas porque no puede estar en diez lugares al mismo tiempo! 🏃‍♂️💨<br><br><strong>Análisis de la Necesidad Real 💛:</strong><br>• Afectados: Santi y las tortuguitas.<br>• Esfuerzo Torpe: Correr por la arena cargando una cubeta manual.<br>• Poder del Micro:bit: ¿Y si usamos el Sensor de Luz para crear un escuadrón de Cutebots 'Guía'?"</p>
-                        <hr style="margin: 1rem 0; border-color: #eee;">
-                        <p class="dialogue assistant">"Ahora, en su <strong>Estudio de Innovación</strong>, busquen a su propio 'Santiago'. ¿Quién en su comunidad está haciendo un esfuerzo agotador por culpa de un problema ambiental?<br><br>• ¿Es alguien que separa basura a mano todo el día? ♻️<br>• ¿Es alguien que vigila que no se desperdicie agua en los baños? 💧<br><br>Dibujen a esa persona 'en plena acción', sudando o esforzándose, y piensen: <strong>¿Cuál súper poder del Cutebot-Micro:bit (luz, temperatura, botones, radio) los salvaría?</strong><br><br>Fíjense cómo aquí partimos de una persona real, un esfuerzo real y una posible dirección tecnológica. Ese mismo patrón seguirán ustedes."</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ============================================ -->
-            <!-- ACTIVIDAD 7: ENTREVISTA DE CAMPO -->
-            <!-- ============================================ -->
-            <div class="activity-card" id="activity-7">
-                <div class="activity-header">
-                    <h2>🕵️ Act. 7: Entrevista de Campo / Perfil de Usuario</h2>
+                    <h2>🔄 Act. 1: Sincronización del Equipo (Stand-up)</h2>
                     <div class="activity-timer">
                         <span class="activity-duration">⏱️ 05:00</span>
                         <button class="timer-start-btn" data-duration="300">Iniciar</button>
@@ -576,55 +266,380 @@
                     <div class="role-card role-teacher">
                         <h4>👨‍🏫 Rol del Maestro</h4>
                         <ul>
-                            <li>Proyectar diapositiva 8.</li>
-                            <li>Indicar que cada estudio elija una persona real.</li>
-                            <li>Circular para asegurar que registren acciones reales, no ideas inventadas.</li>
-                            <li>Recordar la pregunta mágica si se desvían.</li>
+                            <li>Dar la bienvenida con energía y enfoque de "taller de construcción".</li>
+                            <li>Pedir a cada equipo que abra su Kanban y su Dossier de la Fase 1.</li>
+                            <li>Guiar el stand-up: que cada equipo diga en una frase qué construirá hoy.</li>
+                            <li>Confirmar que cada equipo tenga al menos una tarjeta lista para mover a "En Construcción".</li>
+                        </ul>
+                    </div>
+                    <div class="role-card role-xolo">
+                        <h4>🤖 Rol de XOLO</h4>
+                        <p class="xolo-status">⏸️ XOLO EN ESPERA</p>
+                        <ul>
+                            <li>Todavía no se abre el chat: este es un momento de equipo humano.</li>
+                            <li>XOLO se activará en el Brain Spark (Actividad 3).</li>
                         </ul>
                     </div>
                     <div class="role-card role-student">
                         <h4>👦 Rol del Alumno</h4>
                         <ul>
-                            <li>Cada integrante propone un posible usuario o caso.</li>
-                            <li>El equipo elige uno y completa el expediente juntos.</li>
-                            <li>Dibujar y narrar la historia de esa persona.</li>
-                            <li>Anotar: <strong>"¿Qué hiciste la última vez para intentar arreglarlo?"</strong></li>
+                            <li>Reunirse con su equipo y mirar el Kanban.</li>
+                            <li>Responder rápido: ¿qué quedó listo?, ¿qué sigue?, ¿hay algún bloqueo?</li>
+                            <li>Acordar la meta concreta del día.</li>
                         </ul>
                     </div>
                 </div>
-
-                <!-- Roles de equipo en acción -->
-                <div class="team-action-box">
-                    <h4>🧑‍🔬 Roles en Acción</h4>
-                    <div class="team-action-items">
-                        <div class="team-action-item"><strong>🎤 Entrevistador/a:</strong> Guía las preguntas al usuario elegido.</div>
-                        <div class="team-action-item"><strong>🔎 Traductor/a:</strong> Convierte respuestas en notas claras para el Mapa de Empatía.</div>
-                        <div class="team-action-item"><strong>🏗️ Arquitecto/a:</strong> Dibuja al usuario "en plena acción" con el problema.</div>
-                        <div class="team-action-item"><strong>📋 Curador/a:</strong> Verifica que se registren acciones reales, no ideas inventadas.</div>
+                <div class="slide-reference">
+                    <h4>📊 Diapositiva: Stand-up de Constructores 🔄</h4>
+                    <div class="slide-content">
+                        <p><strong>Imagen:</strong> un equipo reunido frente a un tablero Kanban con post-its de colores, señalando una tarjeta.</p>
+                        <p class="highlight-text">🎯 Antes de construir, nos sincronizamos. En 5 minutos sabemos exactamente qué vamos a lograr hoy.</p>
+                        <p><strong>Preguntas guía del stand-up:</strong></p>
+                        <div class="expediente-preguntas">
+                            <p>✅ ¿Qué terminamos la sesión pasada?</p>
+                            <p>⚙️ ¿Cuál es nuestra tarea de hoy?</p>
+                            <p>🚧 ¿Hay algo que nos esté bloqueando?</p>
+                        </div>
+                        <p class="highlight-text" style="margin-top: 1rem;">📌 ¿Es su PRIMERA sesión de prototipado? Salten a la Actividad 2 (Plan del Proyecto). Si no, pasen directo a la Actividad 3 (Brain Spark).</p>
                     </div>
                 </div>
-
-                <div class="slide-reference">
-                    <h4>📊 Diapositiva 8: ¡A llenar el Expediente de Usuario! 🕵️‍♂️🤝</h4>
-                    <div class="slide-content">
-                        <p><strong>Preguntas guía del expediente:</strong></p>
-                        <div class="expediente-preguntas">
-                            <p>👤 ¿A quién ayudamos?</p>
-                            <p>🔄 ¿Qué hizo la última vez?</p>
-                            <p>⏱️ ¿Cuánto tiempo perdió?</p>
-                            <p>💪 ¿Cuánto esfuerzo le costó?</p>
-                        </div>
-                        <p class="highlight-text" style="margin-top: 1rem;">🎯 Identifiquen el esfuerzo pesado que quieren eliminar con su Cutebot-Micro:bit.</p>
+                <div class="optional-script">
+                    <button class="collapsible-button">📖 Ver guion detallado del docente</button>
+                    <div class="collapsible-content">
+                        <p class="dialogue assistant">"¡Bienvenidos, equipos de construcción! 👋🛠️ Ya pasamos la fase de investigar y diseñar; ahora viene la parte más emocionante: <strong>construir su proyecto de verdad</strong>. Cada sesión empezamos igual, con un 'Stand-up': una reunión corta de pie, de 5 minutos, para sincronizarnos antes de meternos a trabajar.<br><br>Abran su tablero Kanban y su Dossier de la Fase 1. Quiero que cada equipo, en una sola frase, me diga tres cosas: qué terminaron la última vez, qué van a construir HOY, y si hay algo que los esté bloqueando.<br><br>Por ejemplo: 'La sesión pasada terminamos la base. Hoy vamos a construir la parte que se mueve. Estamos atorados porque no sabemos cómo unir las dos piezas.' Esa última parte es oro, porque ahí es donde XOLO nos va a ayudar.<br><br>Coordinadores, asegúrense de que su equipo tenga al menos una tarjeta lista para mover a 'En Construcción'. Si todavía no tienen Kanban porque es su primera sesión de prototipado, no se preocupen: ahora mismo lo montamos en la Actividad 2. ¡Vamos!"</p>
                     </div>
                 </div>
             </div>
 
             <!-- ============================================ -->
-            <!-- ACTIVIDAD 8: CIERRE -->
+            <!-- ACTIVIDAD 2: PLAN DEL PROYECTO (SOLO 1ª SESIÓN) -->
             <!-- ============================================ -->
-            <div class="activity-card" id="activity-8">
+            <div class="activity-card" id="activity-2">
                 <div class="activity-header">
-                    <h2>🌟 Act. 8: Cierre – El Compromiso de Diseño</h2>
+                    <h2>📋 Act. 2: Plan del Proyecto <span style="font-size:.6em; background:#ffa600; color:#fff; padding:2px 8px; border-radius:6px; vertical-align:middle;">SOLO 1ª SESIÓN</span></h2>
+                    <div class="activity-timer">
+                        <span class="activity-duration">⏱️ 10:00</span>
+                        <button class="timer-start-btn" data-duration="600">Iniciar</button>
+                    </div>
+                </div>
+
+                <div class="continuidad-box" style="margin-top:0;">
+                    <h4>⚠️ Esta actividad SOLO se hace una vez</h4>
+                    <p>Realiza el <strong>Plan del Proyecto únicamente en la PRIMERA sesión de prototipado</strong>. Aquí el equipo define qué construir, lo descompone en tareas y monta su Kanban. En las siguientes sesiones, <strong>omite esta actividad por completo</strong> y pasa de la Actividad 1 directo a la Actividad 3.</p>
+                </div>
+
+                <div class="roles-section">
+                    <div class="role-card role-teacher">
+                        <h4>👨‍🏫 Rol del Maestro</h4>
+                        <ul>
+                            <li>Explicar el concepto de Núcleo (MVP) conectándolo con el Dossier de la Fase 1.</li>
+                            <li>Guiar la pregunta clave: ¿qué es lo MÍNIMO funcional que demuestra la idea?</li>
+                            <li>Acompañar la creación del Backlog (lista de tareas) y el armado del Kanban.</li>
+                            <li>Confirmar que cada equipo asignó sus cuatro roles.</li>
+                        </ul>
+                    </div>
+                    <div class="role-card role-xolo">
+                        <h4>🤖 Rol de XOLO</h4>
+                        <p class="xolo-status">⏸️ XOLO EN ESPERA</p>
+                        <ul>
+                            <li>La planeación inicial es decisión del equipo humano.</li>
+                            <li>XOLO entra cuando empiece la construcción real (Actividad 3).</li>
+                        </ul>
+                    </div>
+                    <div class="role-card role-student">
+                        <h4>👦 Rol del Alumno</h4>
+                        <ul>
+                            <li>Definir y anotar el Núcleo (MVP) del proyecto.</li>
+                            <li>Descomponer el Núcleo en tareas pequeñas (Backlog).</li>
+                            <li>Montar el Kanban con sus cuatro columnas.</li>
+                            <li>Asignar los roles del equipo y mover la primera tarea a "En Construcción".</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="slide-reference">
+                    <h4>📊 Diapositiva: Nuestro Núcleo y el Tablero Kanban 📋</h4>
+                    <div class="slide-content">
+                        <p><strong>Imagen:</strong> a la izquierda, un boceto del proyecto con una pieza central resaltada ("el núcleo"); a la derecha, un tablero con cuatro columnas de colores.</p>
+                        <p class="highlight-text">🎯 No construimos todo de golpe. Empezamos por el <strong>Núcleo (MVP)</strong>: la versión más simple que ya demuestra que la idea funciona.</p>
+                        <p style="margin-top:1rem;"><strong>El Kanban tiene 4 columnas:</strong></p>
+                        <div class="receta-visual">
+                            <div class="receta-paso"><span>💡</span> <strong>Por Hacer</strong><br>Todas las tareas pendientes.</div>
+                            <div class="receta-paso receta-activo"><span>⚙️</span> <strong>En Construcción</strong><br>En lo que trabajamos ahora.</div>
+                            <div class="receta-paso"><span>🧐</span> <strong>En Revisión</strong><br>Listo para validar.</div>
+                            <div class="receta-paso"><span>✅</span> <strong>¡Listo!</strong><br>Validado y terminado.</div>
+                        </div>
+                        <p><strong>Preguntas guía para definir el Núcleo:</strong></p>
+                        <div class="expediente-preguntas">
+                            <p>🧩 ¿Cuál es la parte indispensable de nuestra idea?</p>
+                            <p>❓ Si quitamos esto, ¿deja de funcionar la idea principal?</p>
+                            <p>⏱️ ¿Podemos construirlo de forma básica en las sesiones que tenemos?</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-action-box">
+                    <h4>🧑‍🔧 Roles en Acción</h4>
+                    <div class="team-action-items">
+                        <div class="team-action-item"><strong>🏗️ Arquitecto/a del Proyecto:</strong> guía la definición del Núcleo y cuida que se mantenga fiel al Dossier de la Fase 1.</div>
+                        <div class="team-action-item"><strong>🛠️ Constructor/a:</strong> propone cómo se construiría cada tarea y qué materiales o herramientas hacen falta.</div>
+                        <div class="team-action-item"><strong>🔎 Validador/a:</strong> ayuda a que cada tarea del Backlog sea clara y "comprobable" (que se pueda saber cuándo está terminada).</div>
+                        <div class="team-action-item"><strong>📋 Coordinador/a:</strong> escribe las tarjetas, arma el Kanban y registra los roles del equipo.</div>
+                    </div>
+                </div>
+
+                <div class="optional-script">
+                    <button class="collapsible-button">📖 Ver guion detallado del docente</button>
+                    <div class="collapsible-content">
+                        <p class="dialogue assistant">"Equipos, no podemos construir TODA su increíble idea de golpe. Necesitamos empezar por lo más importante. A eso le llamamos el <strong>Núcleo</strong> o MVP: la versión más básica pero que YA funciona de su proyecto. Piensen: ¿qué parte de su diseño es absolutamente esencial para mostrar cómo su solución resuelve el problema que encontraron en la Fase 1?<br><br>Abran su Dossier y, guiados por su Arquitecto/a, respondan esta pregunta clave: <strong>'¿Cuál es la parte o función MÁS esencial de nuestro proyecto que podemos construir de forma básica pero funcional en las sesiones que tenemos?'</strong> Enfóquense en lo principal, no en los detalles bonitos. Escriban su Núcleo en un lugar visible para todo el equipo: ese será nuestro objetivo de las próximas sesiones."</p>
+                        <hr style="margin: 1rem 0; border-color: #eee;">
+                        <p class="dialogue assistant">"Ahora que sabemos QUÉ vamos a construir, lo partimos en tareas pequeñas y manejables. A esa lista la llamamos <strong>Backlog</strong>. Piensen en los pasos para construir su Núcleo: ¿cuáles son las piezas o partes principales?, ¿qué acciones necesitan hacer? Escriban cada tarea en una tarjeta o post-it diferente. Que cada tarjeta sea clara y se pueda saber cuándo está terminada. Coloquen TODAS esas tarjetas en la columna 'Por Hacer' (💡) de su Kanban. ¡Ese es su plan de acción para todo el prototipado!"</p>
+                        <hr style="margin: 1rem 0; border-color: #eee;">
+                        <p class="dialogue assistant">"Para terminar la planeación, asignen sus cuatro roles: ¿quién será el <strong>Arquitecto/a del Proyecto</strong> que cuida la visión?, ¿quién el <strong>Constructor/a</strong> que lleva la mano en la construcción?, ¿quién el <strong>Validador/a</strong> que revisa la calidad?, ¿y quién el <strong>Coordinador/a</strong> que gestiona el Kanban y el tiempo? Recuerden que pueden rotar más adelante. Cuando tengan los roles, el Coordinador/a mueve la primera tarjeta más importante de 'Por Hacer' a 'En Construcción' (⚙️). ¡Listos para empezar a construir con XOLO!"</p>
+                    </div>
+                </div>
+
+                <div class="codigo-honor">
+                    <h4>🏅 Código de Honor del Prototipado</h4>
+                    <div class="honor-items">
+                        <div class="honor-item"><strong>1. Prototipo Rápido:</strong> construimos para aprender, no para impresionar.</div>
+                        <div class="honor-item"><strong>2. Falla Barata:</strong> mejor descubrir un error hoy en el prototipo que mañana en la entrega.</div>
+                        <div class="honor-item"><strong>3. XOLO es Copiloto, no Piloto:</strong> las decisiones las toma el equipo; XOLO ayuda a construir.</div>
+                        <div class="honor-item"><strong>4. Cuidamos las Herramientas:</strong> el material del proyecto es nuestra responsabilidad.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- ACTIVIDAD 3: BRAIN SPARK CON XOLO -->
+            <!-- ============================================ -->
+            <div class="activity-card" id="activity-3">
+                <div class="activity-header">
+                    <h2>💡 Act. 3: Brain Spark con XOLO</h2>
+                    <div class="activity-timer">
+                        <span class="activity-duration">⏱️ 20:00</span>
+                        <button class="timer-start-btn" data-duration="1200">Iniciar</button>
+                    </div>
+                </div>
+                <div class="roles-section">
+                    <div class="role-card role-teacher">
+                        <h4>👨‍🏫 Rol del Maestro</h4>
+                        <ul>
+                            <li>Indicar a los equipos que abran el chat con XOLO y se salten el AI Gym.</li>
+                            <li>Proyectar la frase clave: <em>"Xolo, pasemos al Brain Spark directamente."</em></li>
+                            <li>Circular y motivar; recordar que XOLO ayuda a idear, construir y depurar.</li>
+                            <li>Entregar materiales/herramientas conforme cada equipo esté listo para construir.</li>
+                        </ul>
+                    </div>
+                    <div class="role-card role-xolo">
+                        <h4>🤖 Rol de XOLO</h4>
+                        <p class="xolo-status">✅ XOLO ACTIVO</p>
+                        <ul>
+                            <li>Reconoce al estudiante y el contexto de su proyecto final.</li>
+                            <li>Ayuda a convertir la tarea del día en un plan de construcción (GCS).</li>
+                            <li>Guía la construcción paso a paso y resuelve dudas y errores.</li>
+                        </ul>
+                    </div>
+                    <div class="role-card role-student">
+                        <h4>👦 Rol del Alumno</h4>
+                        <ul>
+                            <li>Abrir XOLO y escribir: "Xolo, pasemos al Brain Spark directamente".</li>
+                            <li>Pedir ayuda para definir y construir la tarea que está "En Construcción".</li>
+                            <li>Seguir el GCS de XOLO y aplicarlo a su prototipo real.</li>
+                            <li>Depurar con XOLO si algo no funciona.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="team-action-box">
+                    <h4>🧑‍🔧 Roles en Acción</h4>
+                    <div class="team-action-items">
+                        <div class="team-action-item"><strong>🛠️ Constructor/a:</strong> lleva la mano en la construcción y dialoga con XOLO para obtener el GCS.</div>
+                        <div class="team-action-item"><strong>🏗️ Arquitecto/a:</strong> cuida que lo que se construye siga siendo fiel al Núcleo y al Dossier.</div>
+                        <div class="team-action-item"><strong>🔎 Validador/a:</strong> observa el proceso y va anotando qué habrá que revisar después.</div>
+                        <div class="team-action-item"><strong>📋 Coordinador/a:</strong> vigila el tiempo y mantiene el Kanban al día.</div>
+                    </div>
+                </div>
+
+                <div class="slide-reference">
+                    <h4>📊 Diapositiva: Brain Spark – Construye con tu Copiloto 💡🤖</h4>
+                    <div class="slide-content">
+                        <p><strong>Imagen:</strong> un estudiante frente a su proyecto y, al lado, una burbuja de chat de XOLO con un plan de pasos.</p>
+                        <p><strong>1. 💬 Abre XOLO y salta directo al Brain Spark:</strong></p>
+                        <div class="prompt-box">
+                            <pre>"Xolo, pasemos al Brain Spark directamente. Quiero seguir construyendo mi proyecto. Recuérdame dónde me quedé y ayúdame con la tarea que tengo 'En Construcción'."</pre>
+                        </div>
+                        <p style="margin-top:1.5rem;"><strong>2. 🔬 Construye y descubre con XOLO:</strong></p>
+                        <ul>
+                            <li>¿Cuál es el siguiente paso concreto para terminar esta tarea?</li>
+                            <li>Cuando construyas: ¿funciona como esperabas la primera vez?</li>
+                            <li>Si algo falla, ¿qué cambió y qué te dice XOLO sobre cómo arreglarlo?</li>
+                            <li>¿Tu avance sigue siendo fiel al Núcleo que definieron, o se está desviando?</li>
+                        </ul>
+                        <p class="highlight-text" style="margin-top:1rem;">✨ Recuerda: XOLO te da el GCS (el plan), pero la construcción y las decisiones las hace tu equipo.</p>
+                    </div>
+                </div>
+
+                <div class="optional-script">
+                    <button class="collapsible-button">📖 Ver guion detallado del docente</button>
+                    <div class="collapsible-content">
+                        <p class="dialogue assistant">"¡Llegó la hora de construir! Abran el chat con XOLO. Hoy NO hacemos AI Gym, porque ustedes ya aprendieron los conceptos en las misiones anteriores. Hoy vamos directo a la acción. Escríbanle a XOLO exactamente esto: <strong>'Xolo, pasemos al Brain Spark directamente.'</strong><br><br>XOLO ya los conoce y conoce su proyecto. Pídanle que les recuerde dónde se quedaron y que los ayude con la tarea que tienen 'En Construcción' en su Kanban. Él los va a guiar paso a paso y les va a entregar un GCS, que es como la receta o el plan de construcción de esa tarea.<br><br>Constructores, ustedes llevan la mano: tomen ese plan y aplíquenlo a su prototipo real. Arquitectos, no le quiten el ojo al Núcleo: si lo que están construyendo se empieza a desviar de la idea original, avisen. Validadores, vayan anotando qué habrá que revisar cuando la pieza esté lista. Coordinadores, cuiden el tiempo y mantengan el Kanban al día.<br><br>Y muy importante: si algo no funciona, ¡no se frustren! Eso es prototipar. Cópienle el error o descríbanle el problema a XOLO y pídanle ayuda para encontrar la solución. Falla barata, aprende rápido. Conforme cada equipo esté listo para construir con materiales, se los voy entregando. ¡A trabajar!"</p>
+                    </div>
+                </div>
+
+                <div class="challenge-prompt">
+                    <h4>🚀 Prompt de Desafío (para quienes avancen rápido)</h4>
+                    <div class="prompt-box">
+                        <p><strong>Si ya terminaron su tarea del día y la validaron, pregunta a XOLO:</strong></p>
+                        <p class="challenge-text">"Ya terminé mi tarea del Núcleo. ¿Qué mejora o detalle podría añadir que haga mi proyecto más útil para el usuario que identifiqué, sin alejarme de mi idea principal?"</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- ACTIVIDAD 4: CICLO DE CONSTRUCCIÓN Y VALIDACIÓN -->
+            <!-- ============================================ -->
+            <div class="activity-card" id="activity-4">
+                <div class="activity-header">
+                    <h2>🔎 Act. 4: Ciclo de Construcción y Validación</h2>
+                    <div class="activity-timer">
+                        <span class="activity-duration">⏱️ 10:00</span>
+                        <button class="timer-start-btn" data-duration="600">Iniciar</button>
+                    </div>
+                </div>
+                <div class="roles-section">
+                    <div class="role-card role-teacher">
+                        <h4>👨‍🏫 Rol del Maestro</h4>
+                        <ul>
+                            <li>Anunciar el cambio de foco: de construir a revisar la calidad.</li>
+                            <li>Recordar al Validador/a sus criterios: ¿cumple?, ¿funciona?, ¿es fiel al Núcleo?</li>
+                            <li>Vigilar que el feedback sea claro y específico, no un simple "está mal".</li>
+                            <li>Apoyar a los equipos a mover las tarjetas correctamente en el Kanban.</li>
+                        </ul>
+                    </div>
+                    <div class="role-card role-xolo">
+                        <h4>🤖 Rol de XOLO</h4>
+                        <p class="xolo-status">✅ XOLO ACTIVO (apoyo)</p>
+                        <ul>
+                            <li>Disponible para ayudar a corregir lo que el Validador/a marque.</li>
+                            <li>Ayuda a depurar errores específicos si el equipo lo pide.</li>
+                        </ul>
+                    </div>
+                    <div class="role-card role-student">
+                        <h4>👦 Rol del Alumno</h4>
+                        <ul>
+                            <li>El Validador/a revisa la tarea contra los criterios acordados.</li>
+                            <li>Si está OK → la tarjeta pasa a "¡Listo!" (✅). ¡Celebrar!</li>
+                            <li>Si NO está OK → describir el fallo y devolver la tarjeta a "En Construcción".</li>
+                            <li>El Constructor/a corrige (con ayuda de XOLO si hace falta) y se revisa de nuevo.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="team-action-box">
+                    <h4>🧑‍🔧 Roles en Acción</h4>
+                    <div class="team-action-items">
+                        <div class="team-action-item"><strong>🔎 Validador/a:</strong> lidera la revisión, aplica los criterios y da feedback claro y específico.</div>
+                        <div class="team-action-item"><strong>🛠️ Constructor/a:</strong> aplica las correcciones indicadas, apoyándose en XOLO si la corrección es difícil.</div>
+                        <div class="team-action-item"><strong>🏗️ Arquitecto/a:</strong> confirma que la corrección no aleja al proyecto de su Núcleo.</div>
+                        <div class="team-action-item"><strong>📋 Coordinador/a:</strong> mueve las tarjetas (a "¡Listo!" o de regreso) según la decisión del Validador/a.</div>
+                    </div>
+                </div>
+
+                <div class="slide-reference">
+                    <h4>📊 Diapositiva: El Ciclo Revisar → Feedback → Corregir 🔄</h4>
+                    <div class="slide-content">
+                        <p><strong>Imagen:</strong> un diagrama circular simple con cuatro pasos: Revisar 🔎 → Dar feedback 💬 → Corregir 🛠️ → Volver a revisar ✅.</p>
+                        <p class="highlight-text">🎯 Una tarea no está "lista" porque la construimos; está lista cuando alguien la revisó y funciona.</p>
+                        <p style="margin-top:1rem;"><strong>Checklist de validación:</strong></p>
+                        <div class="expediente-preguntas">
+                            <p>✔️ ¿Cumple lo que pedía la tarea?</p>
+                            <p>⚙️ ¿Funciona de forma básica como debería?</p>
+                            <p>🧩 ¿Encaja y es fiel al Núcleo del proyecto?</p>
+                            <p>🧹 ¿Está limpio y sin errores evidentes?</p>
+                        </div>
+                        <p class="highlight-text" style="margin-top:1rem;">💬 Feedback útil: en vez de "está mal", di "esta parte no se sostiene; habría que reforzar la unión".</p>
+                    </div>
+                </div>
+
+                <div class="optional-script">
+                    <button class="collapsible-button">📖 Ver guion detallado del docente</button>
+                    <div class="collapsible-content">
+                        <p class="dialogue assistant">"¡Cambiamos de sombrero! Dejamos de construir un momento y nos ponemos el sombrero de detectives de calidad 🕵️. Validadores, este es su momento. Revisen la tarea que su equipo tiene 'En Revisión' usando sus criterios: ¿cumple exactamente lo que pedía la tarea?, ¿funciona de forma básica?, ¿sigue siendo fiel al Núcleo que definimos?, ¿se ve limpio y sin errores obvios?<br><br>Cuando terminen de revisar, comuniquen su decisión al equipo. Si todo está bien, ¡felicidades! Expliquen brevemente por qué está bien y el Coordinador/a mueve esa tarjeta a '¡Listo!' (✅). ¡A celebrar ese avance!<br><br>Pero si encontraron algo que necesita ajuste, no digan solamente 'está mal'. Sean específicos: 'esta pieza está floja y se cae' o 'esta parte no hace lo que queríamos cuando la probamos'. Luego, el Coordinador/a devuelve la tarjeta a 'En Construcción' (⚙️) para que el Constructor/a la corrija.<br><br>Constructores, apliquen ese feedback. Si la corrección es complicada, apóyense en XOLO: descríbanle el problema y pídanle ayuda para resolverlo. Arquitectos, asegúrense de que al corregir no nos desviemos de la idea principal. Y recuerden: este ciclo de revisar, dar feedback y corregir es lo que hace que un prototipo de verdad funcione. ¡Sigan el ciclo hasta que la tarea quede lista!"</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- ACTIVIDAD 5: GNIUS STORM – COMPARTIR EL AVANCE -->
+            <!-- ============================================ -->
+            <div class="activity-card" id="activity-5">
+                <div class="activity-header">
+                    <h2>⚡ Act. 5: Gnius STORM – Compartir el Avance</h2>
+                    <div class="activity-timer">
+                        <span class="activity-duration">⏱️ 04:00</span>
+                        <button class="timer-start-btn" data-duration="240">Iniciar</button>
+                    </div>
+                </div>
+                <div class="roles-section">
+                    <div class="role-card role-teacher">
+                        <h4>👨‍🏫 Rol del Maestro</h4>
+                        <ul>
+                            <li>Organizar parejas de equipos para una demo rápida del avance.</li>
+                            <li>Gestionar los tiempos: demo + reflexión + cierre.</li>
+                            <li>Fomentar retroalimentación positiva y concreta entre equipos.</li>
+                            <li>Indicar la subida de evidencias a Gnius Space.</li>
+                        </ul>
+                    </div>
+                    <div class="role-card role-xolo">
+                        <h4>🤖 Rol de XOLO</h4>
+                        <p class="xolo-status">⏸️ XOLO EN ESPERA</p>
+                        <ul>
+                            <li>Disponible solo si hay una duda final urgente.</li>
+                        </ul>
+                    </div>
+                    <div class="role-card role-student">
+                        <h4>👦 Rol del Alumno</h4>
+                        <ul>
+                            <li>Mostrar a otro equipo el avance construido hoy.</li>
+                            <li>Explicar qué funcionó y qué descubrieron al prototipar.</li>
+                            <li>Dar y recibir una idea de mejora.</li>
+                            <li>Subir la evidencia del avance a Gnius Space.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="slide-reference">
+                    <h4>📊 Diapositiva: Think–Pair–Share del Avance ⚡</h4>
+                    <div class="slide-content tps-structure">
+                        <div class="tps-phase">
+                            <h4>🤔 THINK (30 seg)</h4>
+                            <p>Reflexión individual: ¿qué logré construir hoy? ¿qué descubrí al probarlo?</p>
+                        </div>
+                        <div class="tps-phase">
+                            <h4>👥 PAIR (2 min)</h4>
+                            <p>Con otro equipo: muestren su avance y expliquen su experiencia.</p>
+                            <p class="highlight-text">Frase guía: "Hoy logramos que esta parte funcionara. Nos sorprendió que ___ y lo resolvimos ___."</p>
+                        </div>
+                        <div class="tps-phase">
+                            <h4>💬 SHARE (1.5 min)</h4>
+                            <p>Una idea de mejora mutua y cierre del maestro.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="optional-script">
+                    <button class="collapsible-button">📖 Ver guion detallado del docente</button>
+                    <div class="collapsible-content">
+                        <p class="dialogue assistant">"¡Tiempo, constructores! Antes de cerrar, vamos a compartir nuestro avance. Esto es un Gnius STORM rápido. Primero, cada quien piensa 30 segundos en silencio: ¿qué logré construir hoy? y ¿qué descubrí al probarlo?<br><br>Ahora, en parejas de equipos, muéstrense lo que construyeron hoy. No tiene que estar terminado, solo enseñen su avance. Expliquen qué funcionó, qué les costó trabajo y cómo lo resolvieron con su equipo o con XOLO. Usen la frase guía de la pantalla.<br><br>Para cerrar, cada equipo le da al otro UNA idea de mejora concreta y positiva. Escuchar cómo otros resolvieron sus retos casi siempre nos da pistas para los nuestros. Cuando terminen, suban su evidencia a Gnius Space. ¡Buen trabajo de equipo!"</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- ACTIVIDAD 6: CIERRE Y BITÁCORA -->
+            <!-- ============================================ -->
+            <div class="activity-card" id="activity-6">
+                <div class="activity-header">
+                    <h2>🚀 Act. 6: Cierre y Bitácora</h2>
                     <div class="activity-timer">
                         <span class="activity-duration">⏱️ 01:00</span>
                         <button class="timer-start-btn" data-duration="60">Iniciar</button>
@@ -634,59 +649,67 @@
                     <div class="role-card role-teacher">
                         <h4>👨‍🏫 Rol del Maestro</h4>
                         <ul>
-                            <li>Proyectar diapositiva 9.</li>
-                            <li>Felicitar al grupo.</li>
-                            <li>Recordar que guarden su Mapa de Empatía (será la base de la Sesión 2).</li>
-                            <li>Anticipar la siguiente sesión: 10-Star Experience.</li>
+                            <li>Felicitar al grupo por el avance del día.</li>
+                            <li>Pedir que el Kanban quede actualizado y el trabajo guardado y etiquetado.</li>
+                            <li>Que cada equipo deje señalada la primera tarea de la próxima sesión.</li>
+                            <li>Anticipar que el proyecto se sigue construyendo en la siguiente sesión.</li>
+                        </ul>
+                    </div>
+                    <div class="role-card role-xolo">
+                        <h4>🤖 Rol de XOLO</h4>
+                        <p class="xolo-status">⭕ XOLO FINALIZADO</p>
+                        <ul>
+                            <li>La interacción con XOLO ha terminado por hoy.</li>
                         </ul>
                     </div>
                     <div class="role-card role-student">
                         <h4>👦 Rol del Alumno</h4>
                         <ul>
-                            <li>Guardar su Mapa de Empatía y expediente.</li>
-                            <li>Confirmar nombre de estudio, roles e integrantes.</li>
+                            <li>Actualizar el Kanban al estado real del trabajo.</li>
+                            <li>Guardar y etiquetar el prototipo y el trabajo digital.</li>
+                            <li>Dejar marcada la próxima tarjeta de "En Construcción" para la siguiente sesión.</li>
                         </ul>
                     </div>
                 </div>
                 <div class="slide-reference">
-                    <h4>📊 Diapositiva 9: ¡Investigación Iniciada! 🌟</h4>
+                    <h4>📊 Diapositiva: ¡Avance Guardado! 🚀</h4>
                     <div class="slide-content">
-                        <p><strong>Imagen:</strong> Un Micro:bit conectando personas en todo el mundo.</p>
-                        <p class="highlight-text">✅ Hoy completamos el <strong>Paso 1 de la Receta: Real Needs</strong>.</p>
-                        <p>En la próxima sesión usaremos <strong>10-Star Experience 💡</strong> para diseñar la solución perfecta que haga sonreír a su usuario.</p>
-                        <p><strong>¡Ese mismo Mapa de Empatía será la base de la Sesión 2!</strong></p>
+                        <p><strong>Imagen:</strong> el tablero Kanban con tarjetas movidas hacia "¡Listo!" y una caja de proyecto etiquetada y guardada.</p>
+                        <p class="highlight-text">✅ Hoy avanzamos en nuestro proyecto final. El prototipo crece sesión a sesión.</p>
+                        <p>Antes de salir: <strong>Kanban al día</strong>, <strong>trabajo guardado y etiquetado</strong> y la <strong>próxima tarea señalada</strong>.</p>
+                        <p><strong>La próxima sesión empezamos otra vez con un Stand-up rápido y seguimos construyendo justo donde lo dejamos.</strong></p>
                     </div>
                 </div>
                 <div class="optional-script">
                     <button class="collapsible-button">📖 Ver guion detallado del docente</button>
                     <div class="collapsible-content">
-                        <p class="dialogue assistant">"¡Gran trabajo, Agencia! Hoy no inventaron fantasías, hoy entendieron a personas reales. 📜<br><br><strong>Hoy completamos el Paso 1 de nuestra receta: Real Needs.</strong><br><br>En la próxima sesión usaremos el paso 10-Star Experience 💡 para diseñar la solución perfecta que haga sonreír a su usuario. ¡Guarden su Mapa de Empatía!<br><br><strong>Ese mismo mapa será la base de la sesión 2.</strong>"</p>
+                        <p class="dialogue assistant">"¡Gran trabajo hoy, equipos! Su proyecto está un paso más cerca de estar terminado. Antes de irnos, tres cosas obligatorias para que la próxima sesión empecemos sin perder tiempo:<br><br>Primero, dejen su Kanban tal cual está el trabajo: lo que terminaron en '¡Listo!', lo que sigue en proceso en 'En Construcción'. Segundo, guarden y etiqueten su prototipo y su trabajo digital con el nombre de su equipo, para poder retomarlo idéntico la próxima vez. Y tercero, dejen señalada cuál será la primera tarea que van a tomar la siguiente sesión.<br><br>Recuerden: cada sesión de prototipado es un ladrillo más de su proyecto final. La próxima vez arrancamos con un Stand-up rápido y seguimos construyendo justo donde lo dejamos. ¡Nos vemos, constructores!"</p>
                     </div>
                 </div>
 
                 <!-- Entregables finales -->
                 <div class="entregables-cierre">
-                    <h4>📋 Entregables de la Sesión 1</h4>
+                    <h4>📋 Entregables de la Sesión</h4>
                     <div class="entregables-list">
                         <div class="entregable-item">
                             <span class="entregable-num">1</span>
                             <div>
-                                <strong>Mapa de Empatía inicial</strong>
-                                <p>Dibujo del usuario real y el problema. Descripción del esfuerzo real que hace hoy (lo que hace, no lo que quiere).</p>
+                                <strong>Avance del prototipo</strong>
+                                <p>Al menos una tarea del Núcleo construida y validada durante la sesión.</p>
                             </div>
                         </div>
                         <div class="entregable-item">
                             <span class="entregable-num">2</span>
                             <div>
-                                <strong>Misión ODS Confirmada</strong>
-                                <p>Número y nombre del ODS que guía el estudio de diseño.</p>
+                                <strong>Kanban actualizado</strong>
+                                <p>Las tarjetas reflejan el estado real del trabajo y queda señalada la próxima tarea.</p>
                             </div>
                         </div>
                         <div class="entregable-item">
                             <span class="entregable-num">3</span>
                             <div>
-                                <strong>Registro del estudio</strong>
-                                <p>Nombre, integrantes y roles para dar continuidad en las siguientes sesiones.</p>
+                                <strong>Evidencia en Gnius Space</strong>
+                                <p>Captura del avance y de la conversación con XOLO (GCS o ayuda recibida).</p>
                             </div>
                         </div>
                     </div>
@@ -694,8 +717,8 @@
 
                 <!-- Continuidad -->
                 <div class="continuidad-box">
-                    <h4>🔗 Continuidad → Sesión 2</h4>
-                    <p>El <strong>Mapa de Empatía</strong> y el <strong>expediente de usuario</strong> de hoy serán la base para la Sesión 2, donde los equipos diseñarán una solución de <strong>10 Estrellas 💡</strong> para ese mismo usuario, sin cambiar de caso.</p>
+                    <h4>🔗 Continuidad → Siguiente Sesión de Prototipado</h4>
+                    <p>El <strong>avance construido</strong> y el <strong>Kanban actualizado</strong> de hoy son el punto de partida de la próxima sesión. Como este playbook es reutilizable, la siguiente vez se <strong>omite la Actividad 2 (Plan del Proyecto)</strong> y se pasa del Stand-up directo al Brain Spark, hasta que el Núcleo esté completo y listo para la entrega final. 🚀</p>
                 </div>
             </div>
 
