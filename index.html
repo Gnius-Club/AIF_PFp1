@@ -17,7 +17,7 @@
                 <span class="session-label">Prototipado del Proyecto Final 🛠️</span>
             </div>
             <div class="timer-container">
-                <span id="global-timer">⏱️ 40:00</span>
+                <span id="global-timer">⏱️ 42:00</span>
                 <button id="global-start-stop">Start</button>
                 <button id="global-reset">Reset</button>
             </div>
@@ -106,18 +106,36 @@
                     </div>
                 </div>
 
+                <div class="command-section">
+                    <h3>📘 ¿Qué es el GCS?</h3>
+                    <div class="objective-box">
+                        <p><strong>GCS = Gnius Code Spark.</strong> Es el plan paso a paso que XOLO propone para ayudar al equipo a avanzar en la tarea del prototipo que tiene "En Construcción". Cada vez que un equipo le pida ayuda a XOLO para construir algo, lo que reciben de regreso es un GCS. Guardar ese GCS forma parte de la evidencia de la sesión.</p>
+                    </div>
+                </div>
+
                 <div class="command-section xolo-prompt">
                     <h3>🤖 Prompt de Referencia para XOLO (Solo para Maestro)</h3>
                     <div class="prompt-box">
                         <div class="prompt-header">
-                            <span class="prompt-label">⚠️ NOTA: En prototipado NO se hace AI Gym. XOLO ya conoce al estudiante y su proyecto. Los alumnos entran directo al Brain Spark. Este prompt es SOLO de referencia en caso de que un equipo no sepa cómo arrancar:</span>
+                            <span class="prompt-label">⚠️ NOTA: En prototipado NO se hace AI Gym. Los alumnos entran directo al Brain Spark. Este prompt es SOLO de referencia en caso de que un equipo no sepa cómo arrancar:</span>
                             <button class="copy-btn" onclick="copyPrompt('main-prompt')">
                                 <i class="fas fa-copy"></i> Copiar
                             </button>
                         </div>
-                        <pre id="main-prompt">Xolo, pasemos al Brain Spark directamente. Estoy en una sesión de prototipado y quiero seguir construyendo mi proyecto final. Recuérdame en qué parte de mi proyecto me quedé, ayúdame a definir la siguiente tarea concreta y guíame paso a paso para construirla. Si me atoro, ayúdame a encontrar el error y a corregirlo.</pre>
+                        <pre id="main-prompt" style="white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;">Xolo, pasemos al Brain Spark directamente. Estoy en una sesión de prototipado y quiero seguir construyendo mi proyecto final. Recuérdame en qué parte de mi proyecto me quedé, ayúdame a definir la siguiente tarea concreta y entrégame un GCS para construirla. Si me atoro, ayúdame a encontrar el error y a corregirlo.</pre>
                     </div>
-                    <p class="care-reminder" style="margin-top: .8rem;"><strong>📌 Importante:</strong> el AI Gym (la fase de "aprender el concepto") ya quedó atrás en las misiones anteriores. En prototipado los estudiantes <strong>se saltan el AI Gym</strong> y le dicen a XOLO: <em>"Xolo, pasemos al Brain Spark directamente"</em>.</p>
+
+                    <div class="prompt-box" style="margin-top: 1rem; border-left: 4px solid #ffa600;">
+                        <div class="prompt-header">
+                            <span class="prompt-label">🛟 Prompt de RESPALDO – si XOLO no recuerda el proyecto o es la primera sesión de prototipado:</span>
+                            <button class="copy-btn" onclick="copyPrompt('backup-prompt')">
+                                <i class="fas fa-copy"></i> Copiar
+                            </button>
+                        </div>
+                        <pre id="backup-prompt" style="white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;">Xolo, si no recuerdas mi proyecto, te comparto este resumen de mi Dossier de Fase 1: problema que queremos resolver, usuario o comunidad a quien va dirigido, solución propuesta y núcleo del prototipo que queremos construir. Con esta información, ayúdanos a definir la siguiente tarea concreta y un GCS para avanzar.</pre>
+                    </div>
+
+                    <p class="care-reminder" style="margin-top: .8rem;"><strong>📌 Importante:</strong> el AI Gym (la fase de "aprender el concepto") ya quedó atrás en las misiones anteriores. En prototipado los estudiantes <strong>se saltan el AI Gym</strong> y le dicen a XOLO: <em>"Xolo, pasemos al Brain Spark directamente"</em>. Si XOLO no recupera el contexto del proyecto, los equipos usan el prompt de respaldo con su Dossier de Fase 1.</p>
                 </div>
 
                 <div class="command-section">
@@ -150,7 +168,7 @@
                         <div class="essential-card">
                             <div class="essential-icon">🤖</div>
                             <h4>Rol de XOLO</h4>
-                            <p>XOLO es el <strong>copiloto</strong>. Ayuda a idear, a construir y a depurar. Entran directo al Brain Spark. Las decisiones siguen siendo del equipo.</p>
+                            <p>XOLO es el <strong>copiloto</strong>. Ayuda a idear, construir y depurar. Los equipos entran directo al Brain Spark y reciben un <strong>GCS (Gnius Code Spark)</strong>: el plan paso a paso para avanzar. Las decisiones siguen siendo del equipo.</p>
                         </div>
                     </div>
                 </div>
@@ -209,19 +227,19 @@
                             <div class="timeline-content">
                                 <strong>Gnius STORM – Compartir el Avance</strong>
                                 <span class="time-badge">4 min</span>
-                                <p>Demo rápida entre equipos y subida de evidencias a Gnius Space.</p>
+                                <p>Demo rápida entre equipos y retroalimentación mutua.</p>
                             </div>
                         </div>
                         <div class="timeline-item">
                             <div class="timeline-dot">6</div>
                             <div class="timeline-content">
-                                <strong>Cierre y Bitácora</strong>
-                                <span class="time-badge">1 min</span>
-                                <p>Actualizar Kanban, guardar el trabajo y dejar lista la próxima tarea.</p>
+                                <strong>Cierre, Bitácora y Evidencias</strong>
+                                <span class="time-badge">3 min</span>
+                                <p>Subir evidencias a Gnius Space, actualizar Kanban, guardar el trabajo y dejar lista la próxima tarea.</p>
                             </div>
                         </div>
                     </div>
-                    <p class="care-reminder"><strong>⏱️ Nota de tiempos:</strong> los 40 min son una sesión típica (sin Actividad 2). En la <strong>primera</strong> sesión de prototipado, suma ~10 min para el Plan del Proyecto o recorta el Brain Spark a ~12 min. Ajusta libremente según la duración real de tu clase.</p>
+                    <p class="care-reminder"><strong>⏱️ Nota de tiempos:</strong> son alrededor de 42 min en una sesión típica (sin Actividad 2). En la <strong>primera</strong> sesión de prototipado, suma ~10 min para el Plan del Proyecto o recorta el Brain Spark a ~12 min. Ajusta libremente según la duración real de tu clase.</p>
                 </div>
 
                 <div class="command-section">
@@ -229,6 +247,7 @@
                     <div class="troubleshooting-list">
                         <ul>
                             <li><strong>Si los alumnos no pueden ingresar a Gnius Space:</strong> activa XOLO SOS en <a href="https://xolo.gnius.club" target="_blank">xolo.gnius.club</a> para continuar la sesión sin interrumpir la clase.</li>
+                            <li><strong>Si XOLO no recuerda el proyecto del equipo (o es la primera sesión de prototipado):</strong> que abran su Dossier de Fase 1 y usen el <strong>prompt de respaldo</strong> (ver sección "Prompt de Referencia para XOLO"), compartiendo a XOLO el problema, usuario, solución y núcleo del prototipo. Con eso recupera el contexto y entrega un GCS.</li>
                             <li><strong>Si un equipo no sabe por dónde seguir:</strong> que abran su Dossier de la Fase 1 y le digan a XOLO <em>"Xolo, pasemos al Brain Spark directamente"</em> pidiéndole recordar dónde se quedaron y cuál es la siguiente tarea concreta.</li>
                             <li><strong>Si un equipo quiere construirlo TODO de golpe:</strong> recuérdales el Núcleo (MVP). Pregunta: "¿Qué es lo MÍNIMO que necesitan para mostrar que su idea funciona?". Eso se construye primero.</li>
                             <li><strong>Si una tarea se atora o falla:</strong> ¡es una pista, no un fracaso! Que copien el error o describan el problema a XOLO y pidan ayuda para depurarlo paso a paso.</li>
@@ -425,8 +444,10 @@
                     <div class="role-card role-teacher">
                         <h4>👨‍🏫 Rol del Maestro</h4>
                         <ul>
+                            <li>Definir y comunicar la <strong>modalidad de uso de XOLO</strong>: una conversación oficial por equipo o una cuenta por estudiante.</li>
                             <li>Indicar a los equipos que abran el chat con XOLO y se salten el AI Gym.</li>
                             <li>Proyectar la frase clave: <em>"Xolo, pasemos al Brain Spark directamente."</em></li>
+                            <li>Recordar a los equipos el <strong>prompt de respaldo</strong> si XOLO no recuerda su proyecto (sobre todo en la primera sesión).</li>
                             <li>Circular y motivar; recordar que XOLO ayuda a idear, construir y depurar.</li>
                             <li>Entregar materiales/herramientas conforme cada equipo esté listo para construir.</li>
                         </ul>
@@ -435,8 +456,9 @@
                         <h4>🤖 Rol de XOLO</h4>
                         <p class="xolo-status">✅ XOLO ACTIVO</p>
                         <ul>
-                            <li>Reconoce al estudiante y el contexto de su proyecto final.</li>
-                            <li>Ayuda a convertir la tarea del día en un plan de construcción (GCS).</li>
+                            <li>Reconoce al estudiante y, si tiene contexto previo, su proyecto final.</li>
+                            <li>Si no recuerda el proyecto, el equipo le comparte el resumen del Dossier de Fase 1 con el prompt de respaldo.</li>
+                            <li>Ayuda a convertir la tarea del día en un plan de construcción: el <strong>GCS</strong>.</li>
                             <li>Guía la construcción paso a paso y resuelve dudas y errores.</li>
                         </ul>
                     </div>
@@ -465,25 +487,36 @@
                     <h4>📊 Diapositiva: Brain Spark – Construye con tu Copiloto 💡🤖</h4>
                     <div class="slide-content">
                         <p><strong>Imagen:</strong> un estudiante frente a su proyecto y, al lado, una burbuja de chat de XOLO con un plan de pasos.</p>
+
+                        <div class="objective-box" style="margin-bottom: 1rem;">
+                            <p>👥 <strong>Modalidad de uso de XOLO:</strong> cada equipo define una <strong>conversación oficial de trabajo</strong>. Puede ser una sola cuenta abierta por equipo, visible para todos, o una cuenta por estudiante si el docente así lo indica. En cualquier caso, el equipo conserva <strong>una conversación principal</strong> como evidencia del GCS y de la ayuda recibida durante la construcción.</p>
+                        </div>
+
                         <p><strong>1. 💬 Abre XOLO y salta directo al Brain Spark:</strong></p>
                         <div class="prompt-box">
-                            <pre>"Xolo, pasemos al Brain Spark directamente. Quiero seguir construyendo mi proyecto. Recuérdame dónde me quedé y ayúdame con la tarea que tengo 'En Construcción'."</pre>
+                            <pre style="white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;">"Xolo, pasemos al Brain Spark directamente. Quiero seguir construyendo mi proyecto. Recuérdame dónde me quedé y ayúdame con la tarea que tengo 'En Construcción'."</pre>
                         </div>
-                        <p style="margin-top:1.5rem;"><strong>2. 🔬 Construye y descubre con XOLO:</strong></p>
+
+                        <p style="margin-top: 1rem;"><strong>2. 🛟 Si XOLO no recuerda tu proyecto, usa este prompt de respaldo:</strong></p>
+                        <div class="prompt-box" style="border-left: 4px solid #ffa600;">
+                            <pre style="white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;">"Xolo, si no recuerdas mi proyecto, te comparto este resumen de mi Dossier de Fase 1: problema que queremos resolver, usuario o comunidad a quien va dirigido, solución propuesta y núcleo del prototipo que queremos construir. Con esta información, ayúdanos a definir la siguiente tarea concreta y un GCS para avanzar."</pre>
+                        </div>
+
+                        <p style="margin-top:1.5rem;"><strong>3. 🔬 Construye y descubre con XOLO:</strong></p>
                         <ul>
                             <li>¿Cuál es el siguiente paso concreto para terminar esta tarea?</li>
                             <li>Cuando construyas: ¿funciona como esperabas la primera vez?</li>
                             <li>Si algo falla, ¿qué cambió y qué te dice XOLO sobre cómo arreglarlo?</li>
                             <li>¿Tu avance sigue siendo fiel al Núcleo que definieron, o se está desviando?</li>
                         </ul>
-                        <p class="highlight-text" style="margin-top:1rem;">✨ Recuerda: XOLO te da el GCS (el plan), pero la construcción y las decisiones las hace tu equipo.</p>
+                        <p class="highlight-text" style="margin-top:1rem;">✨ Recuerda: XOLO te entrega el <strong>GCS (Gnius Code Spark)</strong>, el plan paso a paso. La construcción y las decisiones las hace tu equipo.</p>
                     </div>
                 </div>
 
                 <div class="optional-script">
                     <button class="collapsible-button">📖 Ver guion detallado del docente</button>
                     <div class="collapsible-content">
-                        <p class="dialogue assistant">"¡Llegó la hora de construir! Abran el chat con XOLO. Hoy NO hacemos AI Gym, porque ustedes ya aprendieron los conceptos en las misiones anteriores. Hoy vamos directo a la acción. Escríbanle a XOLO exactamente esto: <strong>'Xolo, pasemos al Brain Spark directamente.'</strong><br><br>XOLO ya los conoce y conoce su proyecto. Pídanle que les recuerde dónde se quedaron y que los ayude con la tarea que tienen 'En Construcción' en su Kanban. Él los va a guiar paso a paso y les va a entregar un GCS, que es como la receta o el plan de construcción de esa tarea.<br><br>Constructores, ustedes llevan la mano: tomen ese plan y aplíquenlo a su prototipo real. Arquitectos, no le quiten el ojo al Núcleo: si lo que están construyendo se empieza a desviar de la idea original, avisen. Validadores, vayan anotando qué habrá que revisar cuando la pieza esté lista. Coordinadores, cuiden el tiempo y mantengan el Kanban al día.<br><br>Y muy importante: si algo no funciona, ¡no se frustren! Eso es prototipar. Cópienle el error o descríbanle el problema a XOLO y pídanle ayuda para encontrar la solución. Falla barata, aprende rápido. Conforme cada equipo esté listo para construir con materiales, se los voy entregando. ¡A trabajar!"</p>
+                        <p class="dialogue assistant">"¡Llegó la hora de construir! Antes de abrir XOLO, una indicación operativa: cada equipo va a trabajar con una <strong>conversación oficial</strong>. Pónganse de acuerdo si será una sola cuenta abierta por equipo (visible para todos), o si cada quien usará XOLO desde su computadora pero registrando la conversación principal del equipo como evidencia. <em>(El docente define aquí la modalidad que aplica para su grupo.)</em><br><br>Hoy NO hacemos AI Gym, porque ustedes ya aprendieron los conceptos en las misiones anteriores. Hoy vamos directo a la acción. Escríbanle a XOLO exactamente esto: <strong>'Xolo, pasemos al Brain Spark directamente.'</strong><br><br>Pídanle a XOLO que les recuerde dónde se quedaron y que los ayude con la tarea que tienen 'En Construcción' en su Kanban. Él los va a guiar paso a paso y les va a entregar un <strong>GCS, que significa Gnius Code Spark</strong>: es la receta o el plan de construcción de esa tarea.<br><br>⚠️ Importante: si es su primera sesión de prototipado o si XOLO no recuerda su proyecto, usen el <strong>prompt de respaldo</strong> que está en pantalla. Ahí le comparten a XOLO el resumen de su Dossier de Fase 1 (problema, usuario, solución y núcleo) y él recupera el contexto sin perder tiempo.<br><br>Constructores, ustedes llevan la mano: tomen ese GCS y aplíquenlo a su prototipo real. Arquitectos, no le quiten el ojo al Núcleo: si lo que están construyendo se empieza a desviar de la idea original, avisen. Validadores, vayan anotando qué habrá que revisar cuando la pieza esté lista. Coordinadores, cuiden el tiempo y mantengan el Kanban al día.<br><br>Y muy importante: si algo no funciona, ¡no se frustren! Eso es prototipar. Cópienle el error o descríbanle el problema a XOLO y pídanle ayuda para encontrar la solución. Falla barata, aprende rápido. Conforme cada equipo esté listo para construir con materiales, se los voy entregando. ¡A trabajar!"</p>
                     </div>
                 </div>
 
@@ -586,9 +619,9 @@
                         <h4>👨‍🏫 Rol del Maestro</h4>
                         <ul>
                             <li>Organizar parejas de equipos para una demo rápida del avance.</li>
-                            <li>Gestionar los tiempos: demo + reflexión + cierre.</li>
+                            <li>Gestionar los tiempos: pensar + demo + retroalimentación.</li>
                             <li>Fomentar retroalimentación positiva y concreta entre equipos.</li>
-                            <li>Indicar la subida de evidencias a Gnius Space.</li>
+                            <li>Indicar que la subida de evidencias se hará en la actividad de cierre.</li>
                         </ul>
                     </div>
                     <div class="role-card role-xolo">
@@ -603,8 +636,8 @@
                         <ul>
                             <li>Mostrar a otro equipo el avance construido hoy.</li>
                             <li>Explicar qué funcionó y qué descubrieron al prototipar.</li>
-                            <li>Dar y recibir una idea de mejora.</li>
-                            <li>Subir la evidencia del avance a Gnius Space.</li>
+                            <li>Dar y recibir una idea de mejora concreta.</li>
+                            <li>Anotar el feedback recibido para aplicarlo la próxima sesión.</li>
                         </ul>
                     </div>
                 </div>
@@ -622,14 +655,15 @@
                         </div>
                         <div class="tps-phase">
                             <h4>💬 SHARE (1.5 min)</h4>
-                            <p>Una idea de mejora mutua y cierre del maestro.</p>
+                            <p>Una idea de mejora mutua y cierre del maestro. Anoten el feedback recibido.</p>
                         </div>
+                        <p class="highlight-text" style="margin-top: 1rem;">📌 La subida de evidencias a Gnius Space se hace en la actividad de Cierre, con calma.</p>
                     </div>
                 </div>
                 <div class="optional-script">
                     <button class="collapsible-button">📖 Ver guion detallado del docente</button>
                     <div class="collapsible-content">
-                        <p class="dialogue assistant">"¡Tiempo, constructores! Antes de cerrar, vamos a compartir nuestro avance. Esto es un Gnius STORM rápido. Primero, cada quien piensa 30 segundos en silencio: ¿qué logré construir hoy? y ¿qué descubrí al probarlo?<br><br>Ahora, en parejas de equipos, muéstrense lo que construyeron hoy. No tiene que estar terminado, solo enseñen su avance. Expliquen qué funcionó, qué les costó trabajo y cómo lo resolvieron con su equipo o con XOLO. Usen la frase guía de la pantalla.<br><br>Para cerrar, cada equipo le da al otro UNA idea de mejora concreta y positiva. Escuchar cómo otros resolvieron sus retos casi siempre nos da pistas para los nuestros. Cuando terminen, suban su evidencia a Gnius Space. ¡Buen trabajo de equipo!"</p>
+                        <p class="dialogue assistant">"¡Tiempo, constructores! Antes de cerrar, vamos a compartir nuestro avance. Esto es un Gnius STORM rápido. Primero, cada quien piensa 30 segundos en silencio: ¿qué logré construir hoy? y ¿qué descubrí al probarlo?<br><br>Ahora, en parejas de equipos, muéstrense lo que construyeron hoy. No tiene que estar terminado, solo enseñen su avance. Expliquen qué funcionó, qué les costó trabajo y cómo lo resolvieron con su equipo o con XOLO. Usen la frase guía de la pantalla.<br><br>Para cerrar, cada equipo le da al otro UNA idea de mejora concreta y positiva. Escuchar cómo otros resolvieron sus retos casi siempre nos da pistas para los nuestros. ¡Anoten el feedback que reciban! En un momentito pasamos al cierre, donde subiremos la evidencia a Gnius Space con calma. ¡Buen trabajo de equipo!"</p>
                     </div>
                 </div>
             </div>
@@ -639,10 +673,10 @@
             <!-- ============================================ -->
             <div class="activity-card" id="activity-6">
                 <div class="activity-header">
-                    <h2>🚀 Act. 6: Cierre y Bitácora</h2>
+                    <h2>🚀 Act. 6: Cierre, Bitácora y Evidencias</h2>
                     <div class="activity-timer">
-                        <span class="activity-duration">⏱️ 01:00</span>
-                        <button class="timer-start-btn" data-duration="60">Iniciar</button>
+                        <span class="activity-duration">⏱️ 03:00</span>
+                        <button class="timer-start-btn" data-duration="180">Iniciar</button>
                     </div>
                 </div>
                 <div class="roles-section">
@@ -650,9 +684,10 @@
                         <h4>👨‍🏫 Rol del Maestro</h4>
                         <ul>
                             <li>Felicitar al grupo por el avance del día.</li>
+                            <li>Guiar a los equipos a subir sus evidencias a Gnius Space (captura del avance + captura del GCS / conversación con XOLO).</li>
                             <li>Pedir que el Kanban quede actualizado y el trabajo guardado y etiquetado.</li>
                             <li>Que cada equipo deje señalada la primera tarea de la próxima sesión.</li>
-                            <li>Anticipar que el proyecto se sigue construyendo en la siguiente sesión.</li>
+                            <li>Asegurar que todos hayan finalizado la subida antes de cerrar.</li>
                         </ul>
                     </div>
                     <div class="role-card role-xolo">
@@ -665,6 +700,9 @@
                     <div class="role-card role-student">
                         <h4>👦 Rol del Alumno</h4>
                         <ul>
+                            <li>Tomar captura del avance construido hoy.</li>
+                            <li>Tomar captura de la conversación con XOLO (GCS o ayuda recibida).</li>
+                            <li>Subir ambas evidencias a Gnius Space.</li>
                             <li>Actualizar el Kanban al estado real del trabajo.</li>
                             <li>Guardar y etiquetar el prototipo y el trabajo digital.</li>
                             <li>Dejar marcada la próxima tarjeta de "En Construcción" para la siguiente sesión.</li>
@@ -672,18 +710,28 @@
                     </div>
                 </div>
                 <div class="slide-reference">
-                    <h4>📊 Diapositiva: ¡Avance Guardado! 🚀</h4>
+                    <h4>📊 Diapositiva: ¡Avance Guardado y Evidencia Subida! 🚀</h4>
                     <div class="slide-content">
-                        <p><strong>Imagen:</strong> el tablero Kanban con tarjetas movidas hacia "¡Listo!" y una caja de proyecto etiquetada y guardada.</p>
-                        <p class="highlight-text">✅ Hoy avanzamos en nuestro proyecto final. El prototipo crece sesión a sesión.</p>
-                        <p>Antes de salir: <strong>Kanban al día</strong>, <strong>trabajo guardado y etiquetado</strong> y la <strong>próxima tarea señalada</strong>.</p>
-                        <p><strong>La próxima sesión empezamos otra vez con un Stand-up rápido y seguimos construyendo justo donde lo dejamos.</strong></p>
+                        <p><strong>Imagen:</strong> el tablero Kanban con tarjetas movidas hacia "¡Listo!" y, al lado, una pantalla con la evidencia subiéndose a Gnius Space.</p>
+                        <p class="highlight-text">✅ Hoy avanzamos en nuestro proyecto final. Cerramos con todo en orden.</p>
+                        <p><strong>📸 Antes de salir, sube tus evidencias a Gnius Space:</strong></p>
+                        <ol>
+                            <li>Una captura del <strong>avance construido hoy</strong> en su prototipo.</li>
+                            <li>Una captura de la <strong>conversación con XOLO</strong> donde te dio tu GCS o te ayudó a depurar.</li>
+                        </ol>
+                        <p style="margin-top: 1rem;"><strong>🗂️ Además, deja el espacio listo para la próxima vez:</strong></p>
+                        <ul>
+                            <li><strong>Kanban al día</strong> (refleja el trabajo real).</li>
+                            <li><strong>Trabajo guardado y etiquetado</strong> (con el nombre del equipo).</li>
+                            <li><strong>Próxima tarea señalada</strong> en "En Construcción".</li>
+                        </ul>
+                        <p class="highlight-text" style="margin-top: 1rem;">La próxima sesión empezamos otra vez con un Stand-up rápido y seguimos construyendo justo donde lo dejamos.</p>
                     </div>
                 </div>
                 <div class="optional-script">
                     <button class="collapsible-button">📖 Ver guion detallado del docente</button>
                     <div class="collapsible-content">
-                        <p class="dialogue assistant">"¡Gran trabajo hoy, equipos! Su proyecto está un paso más cerca de estar terminado. Antes de irnos, tres cosas obligatorias para que la próxima sesión empecemos sin perder tiempo:<br><br>Primero, dejen su Kanban tal cual está el trabajo: lo que terminaron en '¡Listo!', lo que sigue en proceso en 'En Construcción'. Segundo, guarden y etiqueten su prototipo y su trabajo digital con el nombre de su equipo, para poder retomarlo idéntico la próxima vez. Y tercero, dejen señalada cuál será la primera tarea que van a tomar la siguiente sesión.<br><br>Recuerden: cada sesión de prototipado es un ladrillo más de su proyecto final. La próxima vez arrancamos con un Stand-up rápido y seguimos construyendo justo donde lo dejamos. ¡Nos vemos, constructores!"</p>
+                        <p class="dialogue assistant">"¡Gran trabajo hoy, equipos! Su proyecto está un paso más cerca de estar terminado. Vamos a cerrar con calma, porque dejar las cosas en orden hoy nos ahorra muchísimo tiempo la próxima sesión.<br><br>Primero, sus evidencias. Suban a Gnius Space dos capturas: una del <strong>avance que construyeron hoy</strong> en su prototipo, y una de su <strong>conversación con XOLO</strong>, donde se vea el GCS que les entregó o la ayuda que les dio para depurar. Esa es la huella del trabajo del día.<br><br>Después, tres cosas obligatorias antes de salir: dejen su Kanban tal cual está el trabajo: lo que terminaron en '¡Listo!', lo que sigue en proceso en 'En Construcción'. Guarden y etiqueten su prototipo y su trabajo digital con el nombre de su equipo, para poder retomarlo idéntico la próxima vez. Y dejen señalada cuál será la primera tarea que van a tomar la siguiente sesión.<br><br>Recuerden: cada sesión de prototipado es un ladrillo más de su proyecto final. La próxima vez arrancamos con un Stand-up rápido y seguimos construyendo justo donde lo dejamos. ¡Nos vemos, constructores!"</p>
                     </div>
                 </div>
 
